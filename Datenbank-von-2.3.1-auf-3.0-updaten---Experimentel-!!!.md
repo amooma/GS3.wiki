@@ -1,11 +1,12 @@
-Die Datenbank einer 2.3.X Installation kann auf eine frische 3.0 Installation migriert werden.
+Die Datenbank einer standard 2.3 Installation kann auf eine frische 3.0 Installation migriert werden.
 
 **ACHTUNG**
 
-Das Script ist NICHT für ein "on the fly" update einer 2.3.X gedacht!
+Das hier besprochene Skript ist nicht intensiv getestet worden. Entsprechend bitte nicht auf mission critic systems benutzen!!!
+
 Es ist nur für eine neue Installation mit eingespieltem Backup der alten Daten gedacht.
 
-Backup your data!
+Backup your data! Wenn Sie nicht wissen wie das geht: Dann bitte gar nicht erst an ein Update denken, sondern neu auf einer anderen Hardware installieren.
 
 Schritte:
 
@@ -25,7 +26,4 @@ Keine Garantie!
 Der Code ist meine Privatsache und hat nichts mit Amooma zu tun!
 
 ToDo:
-
 Voicemails, Faxe etc kopieren.
-
-
