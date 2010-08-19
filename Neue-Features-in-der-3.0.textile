@@ -1,0 +1,20 @@
+Nachdem auf der Mailingliste gefragt wurde, fange ich hier einfach mal an eine unsortierte "Neue-Features"-Liste zu erstellen:
+
+h1. Neues Rechtesystem
+* Wer darf Pickup bei wem machen?
+* An welcher Queue darf ich mich anmelden.
+* Einzelne User/Gruppen dürfen bestimmte Queues umleiten und müssen nicht
+ständig beim Admin anrufen.
+* etc.
+
+h1. Queues
+* Live Monitoring von Agents und Queues per AJAX Web-GUI
+* Statische Agents für Queues
+* Skill based Routing für Queues
+* Queue login/logout über Webgui.
+
+h1. Sonstiges
+* Weckruf.
+* Rufumleitung durchbrechen mit Rechtevergabe.
+* Gegensprechen mit Rechtevergabe.
+ 
