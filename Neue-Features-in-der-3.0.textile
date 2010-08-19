@@ -12,9 +12,10 @@ h1. Queues
 * Statische Agents für Queues
 * Skill based Routing für Queues
 * Queue login/logout über Webgui.
+* Upload und Aufnahme von Ansagen vor Queue Eintritt
 
 h1. Sonstiges
 * Weckruf.
 * Rufumleitung durchbrechen mit Rechtevergabe.
 * Gegensprechen mit Rechtevergabe.
- 
+ * GUI für einfaches IVR
