@@ -13,7 +13,8 @@ h1. Queues
 * Skill based Routing für Queues
 * Queue login/logout über Webgui.
 * Upload und Aufnahme von Ansagen vor Queue Eintritt
-
+* Erweiterte und zeitgesteuerte Umleitung von Queues
+ 
 h1. Sonstiges
 * Weckruf.
 * Rufumleitung durchbrechen mit Rechtevergabe.
