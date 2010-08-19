@@ -19,4 +19,5 @@ h1. Sonstiges
 * Weckruf.
 * Rufumleitung durchbrechen mit Rechtevergabe.
 * Gegensprechen mit Rechtevergabe.
- * GUI für einfaches IVR
+* GUI für einfaches IVR
+* Polycom und Tiptel Provisioning
