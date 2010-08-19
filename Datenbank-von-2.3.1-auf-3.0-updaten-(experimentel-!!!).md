@@ -1,8 +1,6 @@
 Die Datenbank einer standard 2.3 Installation kann auf eine frische 3.0 Installation migriert werden.
 
-**ACHTUNG**
-
-Das hier besprochene Skript ist nicht intensiv getestet worden. Entsprechend bitte nicht auf mission critic systems benutzen!!!
+WARNUNG: Das hier besprochene Skript ist nicht intensiv getestet worden. **Entsprechend bitte nicht auf mission critic systems benutzen!!!**
 
 Es ist nur für eine neue Installation mit eingespieltem Backup der alten Daten gedacht.
 
