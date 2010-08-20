@@ -21,3 +21,5 @@ h1. Sonstiges
 * Gegensprechen mit Rechtevergabe.
 * GUI für einfaches IVR
 * Polycom und Tiptel Provisioning
+
+Weitere Infos gibt es übrigens auf "http://github.com/amooma/GemeinschaftPBX/blob/3.0/usr/share/doc/gemeinschaft/CHANGES.txt":http://github.com/amooma/GemeinschaftPBX/blob/3.0/usr/share/doc/gemeinschaft/CHANGES.txt
