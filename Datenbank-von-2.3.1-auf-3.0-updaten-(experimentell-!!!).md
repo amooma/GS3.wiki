@@ -1,4 +1,4 @@
-Die Datenbank einer standard 2.3 Installation kann auf eine frische 3.0 Installation migriert werden.
+Die Datenbank einer Standard-2.3-Installation kann auf eine frische 3.0-Installation migriert werden.
 
 WARNUNG: Das hier besprochene Skript ist nicht intensiv getestet worden. **Entsprechend bitte nicht auf mission critic systems benutzen!!!**
 
