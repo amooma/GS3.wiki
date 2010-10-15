@@ -26,9 +26,9 @@ Produktiv-System - recht schnell (aber es wird rotiert).
 ## Asterisk-CLI /-Log
 
 Mit der Asterisk-Konsole verbinden:
-
-`        asterisk -r`
-
+```sh
+        asterisk -r
+```
 und mit Verbosity 1
 
 `        core set verbose 1`
