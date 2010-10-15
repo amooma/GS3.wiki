@@ -15,7 +15,7 @@ ausführt:
 ```
 
 Falls da nichts steht dann den Log-Level hochsetzen, also die Konfig-
-Datei `/etc/gemeinschaft/gemeinschaft.php` öffnen (in vim oder einem
+Datei `/etc/gemeinschaft/gemeinschaft.php` öffnen (in `vim` oder einem
 anderen Texteditor) und `$LOG_LEVEL` auf `"DEBUG"` stellen. Danach
 sicherheitshalber Asterisk neu starten.
 
