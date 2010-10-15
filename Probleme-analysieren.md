@@ -1,4 +1,5 @@
 Standard-Vorgehensweise zur Analyse bei Problemen:
+
 (von http://groups.google.de/group/gemeinschaft-users/msg/d72c4e9ca0e35bea)
 
 Das generelle Standard-Vorgehen zum Analysieren von Problemen ist
