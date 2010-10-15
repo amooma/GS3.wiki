@@ -30,13 +30,13 @@ Mit der Asterisk-Konsole verbinden:
         asterisk -r
 ```
 und mit Verbosity 1
-
-`        core set verbose 1`
-
+```text
+        core set verbose 1
+```
 bzw. Verbosity 3
-
-`        core set verbose 3`
-
+```text
+        core set verbose 3
+```
 beobachten was da ausgegeben wird während man die betreffende Aktion
 ausführt.
 
