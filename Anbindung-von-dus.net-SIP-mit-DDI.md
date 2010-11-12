@@ -94,14 +94,15 @@ Leider kommt dus.net mit RFC-konformer Caller ID nicht klar, daher ist ein Patch
 
 Die Zeile
 
-`SIPAddHeader(P-Preferred-Identity: ${QUOTE(${URIENCODE(${CALLERID(name)})})} <sip:${CALLERID(num)}@${r_${r}_cid_host}>);`
+```
+   SIPAddHeader(P-Preferred-Identity: ${QUOTE(${URIENCODE(${CALLERID(name)})})} <sip:${CALLERID(num)}@${r_${r}_cid_host}>);
+```
 
 ist zu ersetzen durch:
 
-`if ( "${r_${r}_cid_host}" != "dus.net" ) {`
-
-`       // dus.net won't accept Caller ID if P-Preferred-Identity is set`
-
-`       SIPAddHeader(P-Preferred-Identity: ${QUOTE(${URIENCODE(${CALLERID(name)})})} <sip:${CALLERID(num)}@${r_${r}_cid_host}>);`
-
-`    }`
+```
+   if ( "${r_${r}_cid_host}" != "dus.net" ) {`
+      // dus.net won't accept Caller ID if P-Preferred-Identity is set`
+      SIPAddHeader(P-Preferred-Identity: ${QUOTE(${URIENCODE(${CALLERID(name)})})} <sip:${CALLERID(num)}@${r_${r}_cid_host}>);
+   }
+```
