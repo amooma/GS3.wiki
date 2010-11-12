@@ -101,10 +101,9 @@ Die Zeile
 ist zu ersetzen durch:
 
 ```php
-   if ( "${r_${r}_cid_host}" != "dus.net" ) {`
-      // dus.net won't accept Caller ID if P-Preferred-Identity is set`
+   if ( "${r_${r}_cid_host}" != "dus.net" ) {
+      // dus.net won't accept Caller ID if P-Preferred-Identity is set
       SIPAddHeader(P-Preferred-Identity: ${QUOTE(${URIENCODE(${CALLERID(name)})})} <sip:${CALLERID(num)}@${r_${r}_cid_host}>);
    }
 ```
 
-.
