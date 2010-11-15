@@ -11,6 +11,8 @@ Minimales System installieren ohne grafische Oberfläche. "Minimal" heißt wirkl
 
 h2. Gemeinschaft
 
+*Achtung: Installationsskript funktioniert grade nicht, wir arbeiten dran.*
+
 Bitte als root einloggen und folgende Befehle eingeben:
 
 cd /tmp
