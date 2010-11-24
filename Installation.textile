@@ -16,14 +16,8 @@ h2. Gemeinschaft
 Bitte als root einloggen und folgende Befehle eingeben:
 ```sh
 cd /tmp
-```
-```sh
 wget --no-check-certificate http://github.com/amooma/GemeinschaftPBX/raw/3.0/install.sh
-```
-```sh
 chmod u+x install.sh
-```
-```sh
 ./install.sh
 ```
 
