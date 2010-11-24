@@ -17,7 +17,7 @@ Bitte als root einloggen und folgende Befehle eingeben:
 
 cd /tmp
 
-wget http://github.com/amooma/GemeinschaftPBX/raw/3.0/install.sh
+wget --no-check-certificate http://github.com/amooma/GemeinschaftPBX/raw/3.0/install.sh
 
 chmod u+x install.sh
 
