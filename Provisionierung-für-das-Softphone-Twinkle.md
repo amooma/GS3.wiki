@@ -17,6 +17,6 @@ Dadurch wird man am Hardphone abgemeldet.
 Das lässt sich durch folgende Erweiterung auch automatisch machen:
 
 
-cd ~/.twinkle; wget "http://GS_PROV_HOST/gemeinschaft/prov/twinkle/?login_user=hans&login_pwd=123" -O ~/.twinkle/hans.cfg; twinkle -f hans; twinkle --call "*0*" --immediate
+cd ~/.twinkle; wget "http://GS_PROV_HOST/gemeinschaft/prov/twinkle/?login_user=hans&login_pwd=123" -O ~/.twinkle/hans.cfg; twinkle -f hans; twinkle --call "\*0\*" --immediate
 
 
