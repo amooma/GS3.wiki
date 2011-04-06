@@ -1,4 +1,5 @@
-**Ziel:** Wir wollen es dem Benutzer nicht zumuten, Nummern immer in der Form 49245298765 zu wählen. Es sollen also Anrufe im gleichen Ortsnetz mit 0[Rufnummer] getätigt werden, Anrufe in andere Ortsnetze mit 00[Ortsnetznummer][Rufnummer] und internationale Anrufe mit 000[Landevorwahl][Ortsnetznummer][Rufnummer]. Ich bilde damit das Verhalten der bisherigen Telefonanlage nach.
+**Ziel:** 
+Wir wollen es dem Benutzer nicht zumuten, Nummern immer in der Form 49245298765 zu wählen. Es sollen also Anrufe im gleichen Ortsnetz mit 0[Rufnummer] getätigt werden, Anrufe in andere Ortsnetze mit 00[Ortsnetznummer][Rufnummer] und internationale Anrufe mit 000[Landevorwahl][Ortsnetznummer][Rufnummer]. Ich bilde damit das Verhalten der bisherigen Telefonanlage nach.
 
 
 
