@@ -34,4 +34,4 @@ h1. Sonstiges
 
 * "FAQ-Seite":http://github.com/amooma/GemeinschaftPBX/wiki/Faq. Dort werden alle häufig gestellten Fragen beantwortet.
 * "Probleme analysieren":https://github.com/amooma/GemeinschaftPBX/wiki/Probleme-analysieren
-* "weitere Wiki-Seiten:https://github.com/amooma/GemeinschaftPBX/wiki
+* "weitere Wiki-Seiten":https://github.com/amooma/GemeinschaftPBX/wiki
