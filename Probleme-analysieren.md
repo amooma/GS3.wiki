@@ -11,7 +11,7 @@ meist folgendes:
 Gemeinschaft-Log beobachten während man die betreffende Aktion
 ausführt:
 ```sh
-        tail -f /var/log/gemeinschaft/gs.log
+tail -f /var/log/gemeinschaft/gs.log
 ```
 
 Falls da nichts steht dann den Log-Level hochsetzen, also die Konfig-
@@ -27,15 +27,15 @@ Produktiv-System - recht schnell (aber es wird rotiert).
 
 Mit der Asterisk-Konsole verbinden:
 ```sh
-        asterisk -r
+asterisk -r
 ```
 und mit Verbosity 1
 ```text
-        core set verbose 1
+core set verbose 1
 ```
 bzw. Verbosity 3
 ```text
-        core set verbose 3
+core set verbose 3
 ```
 beobachten was da ausgegeben wird während man die betreffende Aktion
 ausführt.
@@ -46,7 +46,7 @@ Falls sich z.B. ein Telefon gar keine Einstellungen zieht und auch
 nichts im Log von Gemeinschaft zu sehen ist, dann hilft es, die Logs
 des Web-Servers zu beobachten:
 ```sh
-        tail -f /var/log/apache2/*log
+tail -f /var/log/apache2/*log
 ```
 
 Diese Vorgehensweise hilft zwar nicht immer aber relativ oft.
