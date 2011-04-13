@@ -32,4 +32,6 @@ Kostenpflichtig bei der "AMOOMA GmbH":http://www.amooma.de
 
 h1. Sonstiges
 
-* Am wichtigsten ist wohl die "FAQ Seite":http://github.com/amooma/GemeinschaftPBX/wiki/Faq. Dort werden alle häufig gestellten Fragen beantwortet.
+* "FAQ-Seite":http://github.com/amooma/GemeinschaftPBX/wiki/Faq. Dort werden alle häufig gestellten Fragen beantwortet.
+* "Probleme analysieren":https://github.com/amooma/GemeinschaftPBX/wiki/Probleme-analysieren
+* "weitere Wiki-Seiten:https://github.com/amooma/GemeinschaftPBX/wiki
