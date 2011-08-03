@@ -63,9 +63,7 @@ fcpci           -               -       -       -       -       -
 einen Eintrag in /etc/modules:
 
 capidrv
-
 capi
-
 fcpci
 
 23. capiinit start
@@ -74,19 +72,12 @@ fcpci
 (BChannels: 2 sollte enthalten sein). Das sieht etwa so aus:
 
 Number of Controllers : 1
-
 Controller 1:
-
 Manufacturer: AVM GmbH
-
 CAPI Version: 2.0
-
 Manufacturer Version: 3.11-07  (49.23)
-
 Serial Number: 1000001
-
 BChannels: 2
-
 ...
 
 25. Um sicherzustellen, dass beim Neustart alle Treiber und Module
