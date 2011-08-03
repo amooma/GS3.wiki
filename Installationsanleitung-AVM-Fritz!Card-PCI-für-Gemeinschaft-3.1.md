@@ -61,7 +61,6 @@ fcpci           -               -       -       -       -       -
 
 22. CAPI und das fcpci-Modul beim Systemstart automatisch laden durch
 einen Eintrag in /etc/modules:
-
 capidrv
 capi
 fcpci
@@ -70,7 +69,6 @@ fcpci
 
 24. mit capiinfo prüfen, ob alles richtig installiert wurde
 (BChannels: 2 sollte enthalten sein). Das sieht etwa so aus:
-
 Number of Controllers : 1
 Controller 1:
 Manufacturer: AVM GmbH
