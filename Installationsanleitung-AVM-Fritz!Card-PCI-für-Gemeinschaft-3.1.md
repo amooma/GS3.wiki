@@ -60,7 +60,7 @@ fcpci           -               -       -       -       -       -
 
 22. CAPI und das fcpci-Modul beim Systemstart automatisch laden durch
 einen Eintrag in /etc/modules:
-# Fritz!Card
+
 capidrv
 capi
 fcpci
