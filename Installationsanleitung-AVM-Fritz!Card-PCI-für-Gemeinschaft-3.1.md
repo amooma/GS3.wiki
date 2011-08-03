@@ -121,5 +121,7 @@ zulassen" gesetzt werden.
 zusätzlichen 0 für die Amtsholung gewählt werden. Die oben definierte
 MSN 12345 klingelt nun bei eigehenden Anrufen am Account 9999.
 
+Noch ein Hinweis: Anleitung funktioniert nur mit einer Fritz!Card PCI. Bei Verwendung von zwei Karten (beide Fritz!Card PCI) tritt bei mir ein Kernel-Fehler auf, was wahrscheinlich an der PCI-Adressierung liegt. Eine AVM B1 Karte bzw. eine HFC-Karte ist jedoch mit der Fritz!Card PCI kombinierbar. Hierfür gibts jedoch separate Treiber und Anleitungen.
+
 Wenns auch bei Euch geklappt hat, bitte ich um ein kurzes Feedback.
 Danke! 
