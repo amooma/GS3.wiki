@@ -11,7 +11,7 @@ Hier die Anleitung:
 von http://www.debian.org
 
 - Installation von Gemeinschaft 3.1 entsprechend der Anleitung
-https://github.com/amooma/GemeinschaftPBX
+https://github.com/amooma/GemeinschaftPBX/wiki/Installation
 
 - cd /tmp
 
