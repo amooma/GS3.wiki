@@ -27,7 +27,6 @@ linux-headers-`uname -r`
 8. rm fcpci-lib.o
 
 9.1. ln -s 64_fcpci-lib.o fcpci-lib.o   für ein 64-Bit Debian bzw.
-
 9.2. ln -s 32_fcpci-lib.o fcpci-lib.o   für ein 32-Bit Debian
 
 10. cd ../fcpci_src
@@ -56,7 +55,6 @@ avmfritz.conf
 21. Die FRITZ!Card für CAPI bekannt machen, die Raute (#) vor dem
 Eintrag entfernen in Zeile 12 in
 /etc/isdn/capi.conf:
-
 fcpci           -               -       -       -       -       -
 
 22. CAPI und das fcpci-Modul beim Systemstart automatisch laden durch
@@ -69,6 +67,7 @@ fcpci
 
 24. mit capiinfo prüfen, ob alles richtig installiert wurde
 (BChannels: 2 sollte enthalten sein). Das sieht etwa so aus:
+
 Number of Controllers : 1
 Controller 1:
 Manufacturer: AVM GmbH
@@ -84,12 +83,12 @@ nochmal mit capiinfo überprüfen, ob obige Ausgabe kommt.
 
 26. Damit Gemeinschaft 3.1 mit CAPI was anfangen kann ist die Datei
 
-/opt/gemeinschaft-source-3.1/opt/gemeinschaft/etc/asterisk/modules.conf
+/opt/gemeinschaft-source-3.1/opt/gemeinschaft/etc/asterisk/
+modules.conf
 
 mit folgenden Einträgen zu ergänzen:
 
 load => res_features.so
-
 ; load => chan_capi.so
 
 Und in der "Global Section" sollte folgendes stehen:
@@ -113,4 +112,4 @@ zusätzlichen 0 für die Amtsholung gewählt werden. Die oben definierte
 MSN 12345 klingelt nun bei eigehenden Anrufen am Account 9999.
 
 Wenns auch bei Euch geklappt hat, bitte ich um ein kurzes Feedback.
-Danke!
+Danke! 
