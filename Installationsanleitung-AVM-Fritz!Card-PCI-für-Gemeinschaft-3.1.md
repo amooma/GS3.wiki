@@ -25,7 +25,10 @@ https://github.com/amooma/GemeinschaftPBX/wiki/Installation
 
 - rm fcpci-lib.o
 
-- ln -s 64_fcpci-lib.o fcpci-lib.o   für ein 64-Bit Debian bzw. ln -s 32_fcpci-lib.o fcpci-lib.o   für ein 32-Bit Debian
+- ln -s 64_fcpci-lib.o fcpci-lib.o
+   für ein 64-Bit Debian bzw.
+ ln -s 32_fcpci-lib.o fcpci-lib.o
+   für ein 32-Bit Debian
 
 - cd ../fcpci_src
 
