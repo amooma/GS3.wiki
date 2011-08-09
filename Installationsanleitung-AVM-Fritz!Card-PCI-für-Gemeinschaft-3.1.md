@@ -17,8 +17,7 @@ https://github.com/amooma/GemeinschaftPBX/wiki/Installation
 
 - wget https://belug.de/~lutz/pub/fcpci/fritz-fcpci-2.6.31.tar.bz2
 
-- aptitude install build-essential capiutils libcapi20-dev bzip2
-linux-headers-`uname -r`
+- aptitude install build-essential capiutils libcapi20-dev bzip2 asterisk-chan-capi linux-headers-`uname -r`
 
 - tar xvjf fritz-fcpci-2.6.31.tar.bz2
 
