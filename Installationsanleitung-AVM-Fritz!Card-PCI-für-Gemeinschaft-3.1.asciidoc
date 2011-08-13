@@ -88,8 +88,7 @@ nochmal mit capiinfo überprüfen, ob obige Ausgabe kommt.
 
 - Damit Gemeinschaft 3.1 mit CAPI was anfangen kann ist die Datei
 
-/opt/gemeinschaft-source-3.1/opt/gemeinschaft/etc/asterisk/
-modules.conf
+/opt/gemeinschaft-source-3.1/opt/gemeinschaft/etc/asterisk/modules.conf
 
 mit folgenden Einträgen zu ergänzen:
 -----
