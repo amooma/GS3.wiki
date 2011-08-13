@@ -13,50 +13,63 @@ von http://www.debian.org
 - Installation von Gemeinschaft 3.1 entsprechend der Anleitung
 https://github.com/amooma/GemeinschaftPBX/wiki/Installation
 
-- cd /tmp
+- Danach die eigentliche ISDN-Karten-Treiberinstallation:
+-----
+cd /tmp
 
-- wget https://belug.de/~lutz/pub/fcpci/fritz-fcpci-2.6.31.tar.bz2
+wget https://belug.de/~lutz/pub/fcpci/fritz-fcpci-2.6.31.tar.bz2
 
-- aptitude install build-essential capiutils libcapi20-dev bzip2 asterisk-chan-capi linux-headers-`uname -r`
+aptitude install build-essential capiutils libcapi20-dev bzip2 asterisk-chan-capi linux-headers-`uname -r`
 
-- tar xvjf fritz-fcpci-2.6.31.tar.bz2
+tar xvjf fritz-fcpci-2.6.31.tar.bz2
 
-- cd fritz-fcpci-2.6.31
+cd fritz-fcpci-2.6.31
 
-- rm fcpci-lib.o
+rm fcpci-lib.o
+----
+ 
+-----
+ln -s 64_fcpci-lib.o fcpci-lib.o
+----
 
-- **ln -s 64_fcpci-lib.o fcpci-lib.o**
-   für ein 64-Bit Debian bzw.
-**ln -s 32_fcpci-lib.o fcpci-lib.o**
-   für ein 32-Bit Debian
+für ein 64-Bit Debian bzw.
 
-- cd ./fcpci_src
+-----
+ln -s 32_fcpci-lib.o fcpci-lib.o
+----
 
-- make clean
+für ein 32-Bit Debian
 
-- make all
+-----
+cd ./fcpci_src
 
-- mkdir /lib/modules/`uname -r`/extra
+make clean
 
-- cp fcpci.ko /lib/modules/`uname -r`/extra/
+make all
 
-- depmod -a
+mkdir /lib/modules/`uname -r`/extra
 
-- modprobe -rf fcpci
+cp fcpci.ko /lib/modules/`uname -r`/extra/
 
-- modprobe -rf avmfritz
+depmod -a
 
-- modprobe -v fcpci
+modprobe -rf fcpci
 
-- touch /etc/modprobe.d/blacklist-avmfritz.conf
+modprobe -rf avmfritz
 
-- echo "blacklist avmfritz" >> /etc/modprobe.d/blacklist-
-avmfritz.conf
+modprobe -v fcpci
+
+touch /etc/modprobe.d/blacklist-avmfritz.conf
+
+echo "blacklist avmfritz" >> /etc/modprobe.d/blacklist-avmfritz.conf
+----
 
 - Die FRITZ!Card für CAPI bekannt machen, die Raute (#) vor dem
 Eintrag entfernen in Zeile 12 in
 /etc/isdn/capi.conf:
+-----
 fcpci           -               -       -       -       -       -
+----
 
 - CAPI und das fcpci-Modul beim Systemstart automatisch laden durch
 einen Eintrag in /etc/modules:
@@ -67,9 +80,11 @@ capi
 
 fcpci
 
-- capiinit start
+-----
+capiinit start
+----
 
-- mit capiinfo prüfen, ob alles richtig installiert wurde
+- mit **capiinfo** prüfen, ob alles richtig installiert wurde
 (BChannels: 2 sollte enthalten sein). Das sieht etwa so aus:
 
 Number of Controllers : 1
@@ -99,15 +114,16 @@ nochmal mit capiinfo überprüfen, ob obige Ausgabe kommt.
 modules.conf
 
 mit folgenden Einträgen zu ergänzen:
-
+-----
 load => res_features.so
 
 ; load => chan_capi.so
+----
 
 Und in der "Global Section" sollte folgendes stehen:
-
+-----
 chan_capi.so=yes
-
+----
 
 - In der Datei /opt/gemeinschaft/etc/asterisk/capi.conf ist folgendes zu tun:
 
