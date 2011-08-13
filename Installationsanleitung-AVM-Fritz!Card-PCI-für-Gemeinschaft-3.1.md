@@ -13,7 +13,7 @@ von http://www.debian.org
 - Installation von Gemeinschaft 3.1 entsprechend der Anleitung
 https://github.com/amooma/GemeinschaftPBX/wiki/Installation
 
-- cd /tmp
+``- cd /tmp
 
 - wget https://belug.de/~lutz/pub/fcpci/fritz-fcpci-2.6.31.tar.bz2
 
@@ -23,7 +23,7 @@ https://github.com/amooma/GemeinschaftPBX/wiki/Installation
 
 - cd fritz-fcpci-2.6.31
 
-- rm fcpci-lib.o
+- rm fcpci-lib.o``
 
 - **ln -s 64_fcpci-lib.o fcpci-lib.o**
    für ein 64-Bit Debian bzw.
