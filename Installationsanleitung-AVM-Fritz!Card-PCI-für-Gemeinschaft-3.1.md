@@ -109,7 +109,7 @@ chan_capi.so=yes
 
 - Die Datei /opt/gemeinschaft/etc/asterisk/capi.conf sollte ab "language=de" sollte so aussehen:
 
-language=de
+``language=de
 
 ; gateways:
 #exec /opt/gemeinschaft/etc/asterisk/capi-gateways.conf.php
@@ -124,7 +124,7 @@ softdtmf=on
 relaxdtmf=on
 faxdetect=off
 context=from-gg-isdn-bri
-devices=2
+devices=2``
 
 - Jetzt sollte man in Gemeinschaft 3.1 die "Eingehenden Routen" und
 Ausgehenden Routen "Routen & LCR" überprüfen und ggf. an seine
