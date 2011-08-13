@@ -16,63 +16,41 @@ https://github.com/amooma/GemeinschaftPBX/wiki/Installation
 - Danach die eigentliche ISDN-Karten-Treiberinstallation:
 -----
 cd /tmp
-
 wget https://belug.de/~lutz/pub/fcpci/fritz-fcpci-2.6.31.tar.bz2
-
 aptitude install build-essential capiutils libcapi20-dev bzip2 asterisk-chan-capi linux-headers-`uname -r`
-
 tar xvjf fritz-fcpci-2.6.31.tar.bz2
-
 cd fritz-fcpci-2.6.31
-
 rm fcpci-lib.o
 ----
- 
 -----
 ln -s 64_fcpci-lib.o fcpci-lib.o
 ----
-
 für ein 64-Bit Debian bzw.
-
 -----
 ln -s 32_fcpci-lib.o fcpci-lib.o
 ----
-
 für ein 32-Bit Debian
-
 -----
 cd ./fcpci_src
-
 make clean
-
 make all
-
 mkdir /lib/modules/`uname -r`/extra
-
 cp fcpci.ko /lib/modules/`uname -r`/extra/
-
 depmod -a
-
 modprobe -rf fcpci
-
 modprobe -rf avmfritz
-
 modprobe -v fcpci
-
 touch /etc/modprobe.d/blacklist-avmfritz.conf
-
 echo "blacklist avmfritz" >> /etc/modprobe.d/blacklist-avmfritz.conf
 ----
-
 - Die FRITZ!Card für CAPI bekannt machen, die Raute (#) vor dem
 Eintrag entfernen in Zeile 12 in
 /etc/isdn/capi.conf:
 -----
 fcpci           -               -       -       -       -       -
 ----
-
 - CAPI und das fcpci-Modul beim Systemstart automatisch laden durch
-einen Eintrag in /etc/modules:
+einen Eintrag in die Datei /etc/modules:
 
 capidrv
 
@@ -130,35 +108,25 @@ chan_capi.so=yes
 Die Auskommentierung (Semikolon) vor **language=de** ist zu entfernen
 
 Das ist zu ergänzen:
-
+-----
 [ISDN1]
-
 isdnmode=msn
-
 incomingmsn=*
-
 controller=1
-
 group=1
-
 prefix=0
-
 softdtmf=on
-
 relaxdtmf=on
-
 faxdetect=off
-
 context=from-gg-isdn-bri
-
 devices=2
-
+----
 
 - Jetzt sollte man in Gemeinschaft 3.1 die "Eingehenden Routen" und
 Ausgehenden Routen "Routen & LCR" überprüfen und ggf. an seine
 Anforderungen anpassen. z.B. für eingehende Routen in "ISDN (BRI)" für
-Muster ^12345$ (=MSN 12345) und 9999 für das Ziel (hier Admin-
-Account). Testweise kann man unter "Routen & LCR" ist bei Muster ^0
+Muster `^12345$` (=MSN 12345) und 9999 für das Ziel (hier Admin-
+Account). Testweise kann man unter "Routen & LCR" ist bei Muster `^0`
 bei Gruppe [alle] und bei Gateway "ISDN (BRI)" einstellen.
 
 - Die ISDN-Gateway-Gruppe "ISDN (BRI)" sollte einen Haken bei
