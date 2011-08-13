@@ -114,15 +114,25 @@ Die Auskommentierung (Semikolon) vor **language=de** ist zu entfernen
 Das ist zu ergänzen:
 
 [ISDN1]
+
 isdnmode=msn
+
 incomingmsn=*
+
 controller=1
+
 group=1
+
 prefix=0
+
 softdtmf=on
+
 relaxdtmf=on
+
 faxdetect=off
+
 context=from-gg-isdn-bri
+
 devices=2
 
 - Jetzt sollte man in Gemeinschaft 3.1 die "Eingehenden Routen" und
