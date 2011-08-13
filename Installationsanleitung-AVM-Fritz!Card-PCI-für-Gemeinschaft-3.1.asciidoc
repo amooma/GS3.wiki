@@ -22,14 +22,15 @@ tar xvjf fritz-fcpci-2.6.31.tar.bz2
 cd fritz-fcpci-2.6.31
 rm fcpci-lib.o
 ----
+für ein 64-Bit Debian:
 -----
 ln -s 64_fcpci-lib.o fcpci-lib.o
 ----
-für ein 64-Bit Debian bzw.
+bzw. für ein 32-Bit Debian:
 -----
 ln -s 32_fcpci-lib.o fcpci-lib.o
 ----
-für ein 32-Bit Debian
+- Danach:
 -----
 cd ./fcpci_src
 make clean
@@ -45,12 +46,12 @@ echo "blacklist avmfritz" >> /etc/modprobe.d/blacklist-avmfritz.conf
 ----
 - Die FRITZ!Card für CAPI bekannt machen, die Raute (#) vor dem
 Eintrag entfernen in Zeile 12 in
-/etc/isdn/capi.conf:
+**/etc/isdn/capi.conf**:
 -----
 fcpci           -               -       -       -       -       -
 ----
 - CAPI und das fcpci-Modul beim Systemstart automatisch laden durch
-einen Eintrag in die Datei /etc/modules:
+einen Eintrag in die Datei **/etc/modules**:
 
 capidrv
 
@@ -88,7 +89,7 @@ nochmal mit capiinfo überprüfen, ob obige Ausgabe kommt.
 
 - Damit Gemeinschaft 3.1 mit CAPI was anfangen kann ist die Datei
 
-/opt/gemeinschaft-source-3.1/opt/gemeinschaft/etc/asterisk/modules.conf
+**/opt/gemeinschaft-source-3.1/opt/gemeinschaft/etc/asterisk/modules.conf**
 
 mit folgenden Einträgen zu ergänzen:
 -----
@@ -102,11 +103,11 @@ Und in der "Global Section" sollte folgendes stehen:
 chan_capi.so=yes
 ----
 
-- In der Datei /opt/gemeinschaft/etc/asterisk/capi.conf ist folgendes zu tun:
+- In der Datei **/opt/gemeinschaft/etc/asterisk/capi.conf** ist folgendes zu tun:
 
-Die Auskommentierung (Semikolon) vor **language=de** ist zu entfernen
+Die Auskommentierung (Semikolon) vor **language=de** ist zu entfernen.
 
-Das ist zu ergänzen:
+Anschließend ist Nachfolgendes noch zu ergänzen:
 -----
 [ISDN1]
 isdnmode=msn
