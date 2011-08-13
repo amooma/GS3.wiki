@@ -30,7 +30,7 @@ https://github.com/amooma/GemeinschaftPBX/wiki/Installation
 **ln -s 32_fcpci-lib.o fcpci-lib.o**
    für ein 32-Bit Debian
 
-- cd ../fcpci_src
+- cd ./fcpci_src
 
 - make clean
 
@@ -106,6 +106,25 @@ load => res_features.so
 Und in der "Global Section" sollte folgendes stehen:
 
 chan_capi.so=yes
+
+- Die Datei /opt/gemeinschaft/etc/asterisk/capi.conf sollte ab "language=de" sollte so aussehen:
+
+language=de
+
+; gateways:
+#exec /opt/gemeinschaft/etc/asterisk/capi-gateways.conf.php
+
+[ISDN1]
+isdnmode=msn
+incomingmsn=*
+controller=1
+group=1
+prefix=0
+softdtmf=on
+relaxdtmf=on
+faxdetect=off
+context=from-gg-isdn-bri
+devices=2
 
 - Jetzt sollte man in Gemeinschaft 3.1 die "Eingehenden Routen" und
 Ausgehenden Routen "Routen & LCR" überprüfen und ggf. an seine
