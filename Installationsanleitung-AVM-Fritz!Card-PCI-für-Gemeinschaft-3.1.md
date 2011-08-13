@@ -92,6 +92,7 @@ BChannels: 2
 mitgestartet werden, kann nun ein Reboot durchgeführt werden. Danach
 nochmal mit capiinfo überprüfen, ob obige Ausgabe kommt.
 
+
 - Damit Gemeinschaft 3.1 mit CAPI was anfangen kann ist die Datei
 
 /opt/gemeinschaft-source-3.1/opt/gemeinschaft/etc/asterisk/
@@ -106,6 +107,7 @@ load => res_features.so
 Und in der "Global Section" sollte folgendes stehen:
 
 chan_capi.so=yes
+
 
 - In der Datei /opt/gemeinschaft/etc/asterisk/capi.conf ist folgendes zu tun:
 
@@ -134,6 +136,7 @@ faxdetect=off
 context=from-gg-isdn-bri
 
 devices=2
+
 
 - Jetzt sollte man in Gemeinschaft 3.1 die "Eingehenden Routen" und
 Ausgehenden Routen "Routen & LCR" überprüfen und ggf. an seine
