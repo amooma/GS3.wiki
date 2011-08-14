@@ -84,7 +84,7 @@ BChannels: 2
 
 - Um sicherzustellen, dass beim Neustart alle Treiber und Module
 mitgestartet werden, kann nun ein Reboot durchgeführt werden. Danach
-nochmal mit capiinfo überprüfen, ob obige Ausgabe kommt.
+nochmal mit **capiinfo** überprüfen, ob obige Ausgabe kommt.
 
 
 - Damit Gemeinschaft 3.1 mit CAPI was anfangen kann ist die Datei
@@ -94,12 +94,7 @@ nochmal mit capiinfo überprüfen, ob obige Ausgabe kommt.
 mit folgenden Einträgen zu ergänzen:
 -----
 load => res_features.so
-
 ; load => chan_capi.so
-----
-
-Und in der "Global Section" sollte folgendes stehen:
------
 chan_capi.so=yes
 ----
 
