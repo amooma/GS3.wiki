@@ -102,7 +102,7 @@ chan_capi.so=yes
 
 Die Auskommentierung (Semikolon) vor **language=de** ist zu entfernen.
 
-Anschließend ist Nachfolgendes noch zu ergänzen:
+Anschließend ist nachfolgendes noch zu ergänzen:
 -----
 [ISDN1]
 isdnmode=msn
