@@ -19,7 +19,7 @@ cd /tmp
 wget https://belug.de/~lutz/pub/fcpci/fritz-fcpci-2.6.31.tar.bz2
 aptitude install build-essential capiutils libcapi20-dev bzip2 asterisk-chan-capi linux-headers-`uname -r`
 tar xvjf fritz-fcpci-2.6.31.tar.bz2
-cd fritz-fcpci-2.6.31
+cd fritz-fcpci-2.6.31/lib
 rm fcpci-lib.o
 ----
 für ein 64-Bit Debian:
@@ -32,7 +32,7 @@ ln -s 32_fcpci-lib.o fcpci-lib.o
 ----
 - Danach:
 -----
-cd ./fcpci_src
+cd ../fcpci_src
 make clean
 make all
 mkdir /lib/modules/`uname -r`/extra
