@@ -17,7 +17,7 @@ aptitude install capiutils libcapi20-dev asterisk-chan-capi
 touch /etc/modprobe.d/blacklist-avmfritz.conf
 echo "blacklist avmfritz" >> /etc/modprobe.d/blacklist-avmfritz.conf
 ----
-- Die FRITZ!Card für CAPI bekannt machen, die Raute (#) vor dem
+- Die AVM B1-Card für CAPI bekannt machen, die Raute (#) vor dem
 Eintrag entfernen in Zeile 3 in
 **/etc/isdn/capi.conf**:
 -----
