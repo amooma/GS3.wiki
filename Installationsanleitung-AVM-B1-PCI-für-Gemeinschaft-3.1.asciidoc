@@ -23,7 +23,7 @@ Eintrag entfernen in Zeile 3 in
 -----
 b1pci           -           b1.t4    DSS1       -       -       -
 ----
-- Bei einem Anlagenanschluß wäre bei Options P2P zu ergänzen
+- Bei einem Anlagenanschluß wäre bei Options **P2P** zu ergänzen
 
 - CAPI beim Systemstart automatisch laden durch
 einen Eintrag in die Datei **/etc/modules**:
