@@ -12,7 +12,7 @@ cd /usr/lib/isdn
 wget ftp://ftp.in-berlin.de/pub/capi4linux/firmware/b1/3-11-03/b1.t4
 aptitude install capiutils libcapi20-dev asterisk-chan-capi
 ----
-- Danach:
+- Danach (sicherheitshalber):
 -----
 touch /etc/modprobe.d/blacklist-avmfritz.conf
 echo "blacklist avmfritz" >> /etc/modprobe.d/blacklist-avmfritz.conf
