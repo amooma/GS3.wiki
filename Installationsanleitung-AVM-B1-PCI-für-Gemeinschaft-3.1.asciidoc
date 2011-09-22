@@ -8,6 +8,7 @@ https://github.com/amooma/GemeinschaftPBX/wiki/Installation
 
 - Danach die eigentliche ISDN-Karten-Treiberinstallation:
 -----
+mkdir -p /usr/share/isdn
 cd /usr/lib/isdn
 wget ftp://ftp.in-berlin.de/pub/capi4linux/firmware/b1/3-11-03/b1.t4
 aptitude install capiutils libcapi20-dev asterisk-chan-capi
