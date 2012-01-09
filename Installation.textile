@@ -14,7 +14,7 @@ h2. Gemeinschaft
 Bitte als root einloggen und folgende Befehle eingeben:
 ```
 cd /tmp
-wget --no-check-certificate http://github.com/amooma/GemeinschaftPBX/raw/3.1/install.sh
+wget --no-check-certificate http://github.com/amooma/GS3/raw/3.1/install.sh
 chmod u+x install.sh
 ./install.sh
 ```
@@ -25,13 +25,10 @@ Fertig.
 
 h1. Wo bekomme ich Hilfe?
 
-Kostenlos auf der Mailingliste:
-"http://groups.google.com/group/gemeinschaft-users":http://groups.google.com/group/gemeinschaft-users
-
 Kostenpflichtig bei der "AMOOMA GmbH":http://www.amooma.de
 
 h1. Sonstiges
 
-* "FAQ-Seite":http://github.com/amooma/GemeinschaftPBX/wiki/Faq. Dort werden alle häufig gestellten Fragen beantwortet.
-* "Probleme analysieren":https://github.com/amooma/GemeinschaftPBX/wiki/Probleme-analysieren
-* "weitere Wiki-Seiten":https://github.com/amooma/GemeinschaftPBX/wiki
+* "FAQ-Seite":http://github.com/amooma/GS3/wiki/Faq. Dort werden alle häufig gestellten Fragen beantwortet.
+* "Probleme analysieren":https://github.com/amooma/GS3/wiki/Probleme-analysieren
+* "weitere Wiki-Seiten":https://github.com/amooma/GS3/wiki
