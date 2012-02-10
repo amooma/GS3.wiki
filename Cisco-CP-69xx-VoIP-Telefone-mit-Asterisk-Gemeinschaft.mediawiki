@@ -1,10 +1,10 @@
 == Allgemeines ==
 
-Cisco CP-69xx sind Business-VoIP-Telefone für den Gebrauch mit dem Cisco CallManager. Die Telefone werden standardmässig mit einem Firmware-Image ausgeliefert, das das proprietäre SCCP- ("Skinny"-) Protokoll unterstützt. Es gibt auch Firmware-Images für SIP, die bei Cisco zum Download zur Verfügung stehen (kostenpflichtiger Cisco-Account erforderlich, alternativ Cisco-Partner um die Images bitten). Die nachfolgende Anleitung wurde anhand eines CP-6941 erstellt. Sie sollte ebenso mit CP-6921, 6945 und 6961 funktionieren. Für das 6901 und das 6911 gibt es (möglicherweise) keine Firmware-Images für SIP.
+Cisco CP-69xx sind Business-VoIP-Telefone für den Gebrauch mit dem Cisco CallManager. Die Telefone werden standardmässig mit einem Firmware-Image ausgeliefert, das das proprietäre SCCP- ("Skinny"-) Protokoll unterstützt. Es gibt aber auch Firmware-Images für SIP, die bei Cisco zum Download zur Verfügung stehen (kostenpflichtiger Cisco-Account erforderlich, alternativ Cisco-Partner um die Images bitten). Die nachfolgende Anleitung wurde mit einem CP-6941 erstellt. Sie sollte ebenso mit CP-6921, 6945 und 6961 funktionieren. Für das 6901 und das 6911 gibt es (möglicherweise) keine Firmware-Images für SIP.
 
 Man kann mit den Cisco-Telefonen kein Provisioning machen, wie man es von Gemeinschaft gewohnt ist, ausserdem gibt es Einschränkungen bei SIP (s.u.). Cisco vermarktet die Telefone auch nicht für SIP und Support für was anderes als den Betrieb mit dem Cisco CallManager gibt es nicht. Kurz gesagt, '''wer die Wahl hat, welche Telefone er für seine Asterisk/Gemeinschaft-Anlage kauft, sollte von den Cisco CP-69xx Abstand nehmen''' und stattdessen Geräte von Snom, Grandstream, Siemens, etc. erwägen.
 
-Grundsätzlich funktioniert der Betrieb der Cisco-Telefone an Asterisk/Gemeinschaft folgendermassen: Nach den erforderlichen Änderungen am Gemeinschaft-Server (s.u.) benötigt man für jedes Telefon eine Konfigurationsdatei im XML-Format im Root-Verzeichnis des TFTP-Servers. Nach dem Booten bekommen die Cisco-Telefone ihre IP-Daten per DHCP und holen sich ihre individuelle Konfigurationsdatei (sowie eine oder mehrere globale Konfigurationsdateien) per TFTP vom Gemeinschaft-Server. In der individuellen Konfigurationsdatei muss der SIP-Username (Durchwahl) und das SIP-Passwort des auf dem Gemeinschaft-Server eingerichteten Benutzers konfiguriert sein. Damit jedes einzelne Telefon "weiss", welche Konfigurationsdatei die eigene ist, haben die Konfigurationsdateien systematische Namen, in denen die MAC-Adresse des jeweiligen Telefons auftaucht (z.B. <i>SEPD0D0FD17395E.cnf.xml</i> - MAC-Adresse D0:D0:FD:17:39:5E, wichtig: Nur Grossbuchstaben verwenden!).
+Grundsätzlich funktioniert der Betrieb der Cisco-Telefone an Asterisk/Gemeinschaft folgendermassen: Nach den erforderlichen Änderungen am Gemeinschaft-Server (s.u.) benötigt man für jedes Telefon eine Konfigurationsdatei im XML-Format im Root-Verzeichnis des TFTP-Servers. Nach dem Booten bekommen die Cisco-Telefone ihre IP-Daten per DHCP und holen sich ihre individuelle Konfigurationsdatei (sowie eine oder mehrere globale Konfigurationsdateien) per TFTP vom Gemeinschaft-Server. In der individuellen Konfigurationsdatei muss der SIP-Username (Durchwahl) und das SIP-Passwort des auf dem Gemeinschaft-Server eingerichteten Benutzers eingetragen sein. Damit jedes einzelne Telefon "weiss", welche Konfigurationsdatei die eigene ist, haben die Konfigurationsdateien systematische Namen, in denen die MAC-Adresse des jeweiligen Telefons auftaucht (z.B. <i>SEPD0D0FD17395E.cnf.xml</i> - MAC-Adresse D0:D0:FD:17:39:5E, wichtig: Nur Grossbuchstaben verwenden!).
 
 Nachfolgend wird als Beispiel angenommen, dass der Gemeinschaft-Server und alle Telefone sich im IP-Subnetz 10.10.32.0/19 befinden. Die Benutzerin des Cisco-Telefons mit der MAC-Adresse D0:D0:FD:17:39:5E ist Lieschen Mueller. Sie hat die Durchwahl 7939 (=SIP-Username) und das SIP-Passwort 4711081542 (und ist mit diesen Daten im Gemeinschaft-Server eingetragen).
 
@@ -26,6 +26,7 @@ Ausser dem Cisco-Telefon und einem funktionierenden Gemeinschaft ist folgendes e
 == Konfiguration ==
 
 === <i>/etc/dhcp/dhcpd.conf</i> (Ausschnitt) ===
+
  ########################################################
  #  Cisco CP-6941
  ########################################################
@@ -40,8 +41,9 @@ Ausser dem Cisco-Telefon und einem funktionierenden Gemeinschaft ist folgendes e
  default-lease-time 2764800;  # 32 days
  max-lease-time     3024000;  # 35 days
  }
-}
+
 === TFTP-Rootverzeichnis ===
+
  root@gemeinschaft:/srv/tftp# ls -la
  total 11684
  drwxr-xr-x 2 nobody root    4096 Feb  9 16:21 .
@@ -55,13 +57,14 @@ Ausser dem Cisco-Telefon und einem funktionierenden Gemeinschaft ist folgendes e
  -rw-r--r-- 1 root   root     148 Feb  9 14:49 dialplan.xml
 
 === <i>/srv/tftp/dialplan.xml</i> ===
+
  <DIALTEMPLATE>
  <TEMPLATE MATCH="...." TIMEOUT="1"/><!-- Internal Ext. -->
  <TEMPLATE MATCH="*" Timeout="10"/> <!-- Anything else -->
  </DIALTEMPLATE>
 
 === <i>/srv/tftp/SEPD0D0FD17395E.cnf.xml</i> ===
- <nowiki>
+
  <device>
  <deviceProtocol>SIP</deviceProtocol>
  <sshUserId>admin</sshUserId>
@@ -240,4 +243,3 @@ Ausser dem Cisco-Telefon und einem funktionierenden Gemeinschaft ist folgendes e
  <certHash></certHash>
  <encrConfig>false</encrConfig>
  </device>
-</nowiki>
