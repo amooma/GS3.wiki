@@ -1,0 +1,23 @@
+== Allgemeines ==
+
+Cisco CP-69xx sind Business-VoIP-Telefone für den Gebrauch mit dem Cisco CallManager. Die Telefone werden standardmässig mit einem Firmware-Image ausgeliefert, das das SCCP- ("Skinny"-) Protokoll unterstützt. Es gibt auch Firmware-Images für SIP, die bei Cisco zum Download zur Verfügung stehen (kostenpflichtiger Cisco-Account erforderlich, alternativ Cisco-Partner um die Images bitten). Die nachfolgende Anleitung wurde anhand eines CP-6941 erstellt. Sie sollte ebenso mit CP-6921, 6945 und 6961 funktionieren. Für das 6901 und das 6911 gibt es (möglicherweise) keine Firmware-Images für SIP.
+
+== Voraussetzungen ==
+
+Ausser dem Cisco-Telefon und einem funktionierenden Gemeinschaft ist folgendes erforderlich:
+* '''TFTP-Server auf Gemeinschaft'''
+** <tt>apt-get install atftpd</tt>
+** Parameter in <i>/etc/default/atftpd</i>
+*** <tt>USE_INETD=false</tt>
+*** <tt>OPTIONS="--bind-address 10.10.32.1 --tftpd-timeout 300 --retry-timeout 5 --mcast-port 1758<br>--mcast-addr 239.239.239.0-255 --mcast-ttl 1 --maxthread 100 --verbose=5 /srv/tftp"</tt>
+** Der Gemeinschaft-Server und alle Telefone befinden sich im IP-Subnetz 10.10.32.0/19
+** Das Root-Verzeichnis der TFTP-Servers ist <i>/srv/tftp</i>
+* '''NAT für Asterisk/SIP abschalten'''
+** In <i>/opt/gemeinschaft/etc/asterisk/sip.conf</i><br><tt>nat = never</tt><br>setzen. '''Wer SIP mit NAT-Unterstützung braucht, kann die Cisco-Telefone nicht benutzen'''.
+** Danach Asterisk neu starten und mit<br><tt>asterisk -rvvvvvv</tt><br>auf den laufenden Asterisk aufschalten. Ein<br><tt>sip show settings</tt><br> sollte "Nat: No" unter "Default Settings" anzeigen.
+* Die SIP-Firmware für die Telefone gibt es in Form eines ZIP-Archivs. Gegenwärtig (Februar 2012) ist Version 9.2.2.7 aktuell. Das zugehörige ZIP-Archiv ist "cmterm-69xx-sip.9-2-2-7.zip" und muss im Root-Verzeichnis des TFTP-Servers entpackt werden.
+
+
+== Konfiguration ==
+
+TODO
