@@ -53,7 +53,7 @@ Cisco-Telefonen ihren TFTP-Server "mitteilt" (s.u.)
 *** ++USE_INETD=false++
 *** ++OPTIONS="--bind-address 10.10.32.1 --tftpd-timeout 300 --retry-timeout 5 --mcast-port 1758 +
 --mcast-addr 239.239.239.0-255 --mcast-ttl 1 --maxthread 100 --verbose=5 /srv/tftp"++
-** Das Root-Verzeichnis der TFTP-Servers ist _/srv/tftp_
+** Das Root-Verzeichnis des TFTP-Servers ist _/srv/tftp_
 * NAT für Asterisk/SIP abschalten
 ** In _/opt/gemeinschaft/etc/asterisk/sip.conf_ +
 ++nat = never++ +
@@ -63,10 +63,15 @@ setzen. *Wer SIP mit NAT-Unterstützung braucht, kann die Cisco-Telefone nicht b
 auf den laufenden Asterisk aufschalten. Ein +
 ++sip show settings++ +
 sollte "Nat: No" unter "Default Settings" anzeigen.
-* Die SIP-Firmware für die Telefone gibt es in Form eines ZIP-Archivs.
-  Gegenwärtig (Februar 2012) ist Version 9.2.2.7 aktuell. Das zugehörige
-  ZIP-Archiv ist "cmterm-69xx-sip.9-2-2-7.zip" und muss im Root-Verzeichnis des
-  TFTP-Servers entpackt werden.
+* Die SIP-Firmware für die Telefone gibt es in Form eines ZIP-Archivs. Gegenwärtig (Februar 2012) ist Version 9.2.2.7 aktuell. Das zugehörige ZIP-Archiv ist "cmterm-69xx-sip.9-2-2-7.zip" und muss im Root-Verzeichnis des TFTP-Servers entpackt werden.
+
+== Weitere Hinweise ==
+
+* In +
+_/var/log/daemon.log_ +
+kann man sehen, welche IP-Adresse das Telefon bekommt, welche MAC-Adresse es hat (steht aber auch hinten auf dem Gerät drauf) und welche Dateien es per TFTP zu laden versucht.
+* Die unten als Beispiel angeführte XML-Konfigurationsdatei funktioniert, sie enthält aber sowohl Tags, die nicht erforderlich sind als auch nicht alle möglichen Tags.
+* Bevor man das Telefon anschliesst und mit Strom versorgt, sollten alle Änderungen vorgenommen sein und die erforderlichen Dateien im TFTP-Rootverzeichnis vorliegen. Als erstes flasht das Telefon dann die SIP-Firmware und startet neu. Wenn danach alles glatt geht, erscheinen auf dem Display die konfigurierten Daten und das Telefon funktioniert.
 
 == Konfiguration ==
 
@@ -106,7 +111,7 @@ drwxr-xr-x 3 root   root    4096 Aug 30 12:12 ..
 --------------------------------------
 
 === _/srv/tftp/dialplan.xml_ ===
-[source,xml]
+
 --------------------------------------
 <DIALTEMPLATE>
 <TEMPLATE MATCH="...." TIMEOUT="1"/><!-- Internal Ext. -->
@@ -115,7 +120,7 @@ drwxr-xr-x 3 root   root    4096 Aug 30 12:12 ..
 --------------------------------------
 
 === _/srv/tftp/SEPD0D0FD17395E.cnf.xml_ ===
-[source,xml]
+
 --------------------------------------
 <device>
   <deviceProtocol>SIP</deviceProtocol>
