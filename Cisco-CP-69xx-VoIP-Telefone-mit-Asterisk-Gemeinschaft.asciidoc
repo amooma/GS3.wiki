@@ -69,9 +69,14 @@ sollte "Nat: No" unter "Default Settings" anzeigen.
 
 * In +
 _/var/log/daemon.log_ +
-kann man sehen, welche IP-Adresse das Telefon bekommt, welche MAC-Adresse es hat (steht aber auch hinten auf dem Gerät drauf) und welche Dateien es per TFTP zu laden versucht.
-* Die unten als Beispiel angeführte XML-Konfigurationsdatei funktioniert, sie enthält aber sowohl Tags, die nicht erforderlich sind als auch nicht alle möglichen Tags.
+kann man sehen, welche IP-Adresse das Telefon bekommt, welche MAC-Adresse es hat (steht auch hinten auf dem Gerät drauf) und welche Dateien es per TFTP zu laden versucht.
+* Die unten als Beispiel angeführte XML-Konfigurationsdatei funktioniert, sie enthält aber sowohl Tags, die für ein grundsätzliches Funktionieren des Telefons nicht erforderlich sind als auch nicht alle möglichen Tags. Da Cisco keine Dokumentation zu den Konfigurationsoptionen veröffentlicht, muss man für eine gewünschte Option (z.B. Tastenbelegung) ggf. etwas herumprobieren. Die Cisco-VoIP-Telefone der Produktreihe 79xx werden auf die gleiche Art konfiguriert (XML-Datei per TFTP) und viele Konfigurationsoptionen sind auch gleich.
 * Bevor man das Telefon anschliesst und mit Strom versorgt, sollten alle Änderungen vorgenommen sein und die erforderlichen Dateien im TFTP-Rootverzeichnis vorliegen. Als erstes flasht das Telefon dann die SIP-Firmware und startet neu. Wenn danach alles glatt geht, erscheinen auf dem Display die konfigurierten Daten und das Telefon funktioniert.
+* Findet ein Telefon keine Konfigurationsdatei auf dem TFTP-Server, versucht es ca. alle 30 s erneut, eine Datei zu laden. Sobald es eine Datei geladen hat, unterbleiben weitere Ladeversuche. Hat man eine Konfigurationsdatei geändert und will, dass das Telefon die Datei lädt, führt man per Telefon-Menue einen Reset durch (die Taste mit dem Zahnrad drücken und dann zu den "Admin-Settings" und "Reset All" durchhangeln).
+* Nützliche Links:
+** http://www.cisco.com/en/US/products/ps10326/tsd_products_support_series_home.html[Cisco Produktseite]
+** http://www.voip-info.org/wiki/view/Asterisk+phone+cisco+79x1+xml+configuration+files+for+SIP[Asterisk phone cisco 79x1 xml configuration files for SIP]
+** http://www.voip-info.org/wiki/view/Asterisk+phone+cisco+7970+SIP[Asterisk phone cisco 7970 SIP]
 
 == Konfiguration ==
 
