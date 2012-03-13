@@ -281,3 +281,5 @@ drwxr-xr-x 3 root   root    4096 Aug 30 12:12 ..
   <encrConfig>false</encrConfig>
 </device>
 --------------------------------------
+
+Daniel Bischof - CC BY-SA 3.0 - http://creativecommons.org/licenses/by-sa/3.0/de/
