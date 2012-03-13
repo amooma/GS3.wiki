@@ -2,7 +2,7 @@
 
 == Allgemeines ==
 
-Cisco CP-69xx sind Business-VoIP-Telefone für den Gebrauch mit dem Cisco CallManager. Die Telefone werden standardmässig mit einem Firmware-Image ausgeliefert, das das proprietäre SCCP- ("Skinny"-) Protokoll unterstützt. Es gibt aber auch Firmware-Images für SIP, die bei Cisco zum Download zur Verfügung stehen (kostenpflichtiger Cisco-Account erforderlich, alternativ Cisco-Partner um die Images bitten). Die nachfolgende Anleitung wurde mit einem CP-6941 erstellt. Sie sollte ebenso mit einem CP-6921, -6945 oder -6961 funktionieren. Für das CP-6901 und das -6911 gibt es (anscheinend) keine Firmware-Images für
+Cisco CP-69xx sind Business-VoIP-Telefone für den Gebrauch mit dem Cisco CallManager. Die Telefone werden standardmässig mit einem Firmware-Image ausgeliefert, das das proprietäre SCCP- ("Skinny"-) Protokoll unterstützt. Es gibt aber auch Firmware-Images für SIP, die bei Cisco zum Download zur Verfügung stehen (kostenpflichtiger Cisco-Account erforderlich, alternativ Cisco-Partner um die Images bitten). Die nachfolgende Anleitung wurde für ein CP-6941 erstellt. Sie sollte ebenso mit einem CP-6921, -6945 oder -6961 funktionieren. Für das CP-6901 und das -6911 gibt es (anscheinend) keine Firmware-Images für
 SIP.
 
 Man kann mit den Cisco-Telefonen kein Provisioning machen, wie man es von Gemeinschaft gewohnt ist, ausserdem gibt es Einschränkungen bei SIP (s.u.). Cisco vermarktet die Telefone auch nicht für SIP und Support für was anderes als den Betrieb mit dem Cisco CallManager gibt es nicht. Kurz gesagt, wer
