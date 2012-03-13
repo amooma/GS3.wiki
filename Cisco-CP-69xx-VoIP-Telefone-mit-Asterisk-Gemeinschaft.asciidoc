@@ -49,6 +49,8 @@ kann man sehen, welche IP-Adresse das Telefon bekommt, welche MAC-Adresse es hat
 * Findet ein Telefon keine Konfigurationsdatei auf dem TFTP-Server, versucht es ca. alle 30 s erneut, eine Datei zu laden. Sobald es eine Datei geladen hat, unterbleiben weitere Ladeversuche. Hat man eine Konfigurationsdatei geändert und will, dass das Telefon die Datei lädt, führt man per Telefon-Menue einen Reset durch (die Taste mit dem Zahnrad drücken und dann zu den "Admin-Settings" und "Reset All" durchhangeln).
 * Mit der unten als Beispiel angeführten XML-Konfigurationsdatei funktioniert das Cisco-Telefon grundsätzlich, aber Sie schöpft nicht alle Möglichkeiten aus, die das Telefon bietet. Die Voicemail-Taste funktioniert (Tag "messagesNumber") bei einem Standard-Gemeinschaft, ist aber leicht anpassbar, wenn man eine andere Nummer für Voicemail verwendet. Die Line-Tasten am Display lassen sich mit verschiedenen Funktionen belegen (Tag "featureID") - nicht nur mit einer SIP-Line, sondern z.B. auch mit einer Kurzwahl. Innerhalb der Gemeinschaft-Anlage funktionieren Konferenz und Call-Transfer. Weniger trivial ist das Telefonbuch: Cisco sieht hier ein "Personal-" und ein "Corporate-Directory" vor - bei beiden wird eine HTTP-URL aufgerufen, die man auch in der XML-Konfigurationsdatei definieren kann. Wenn man entsprechende Verzeichnisse und Dateien auf dem Webserver der Gemeinschaft-Anlage einrichtet, kann man hier zumindest eine rudimentäre Funktionalität gewährleisten. Da Cisco keine Dokumentation zu den Konfigurationsoptionen veröffentlicht, muss man für eine gewünschte Option (z.B. Tastenbelegung) ggf. etwas herumprobieren. Die Cisco-VoIP-Telefone der Produktreihe 79xx werden auf die gleiche Art konfiguriert (XML-Datei per TFTP) und viele Konfigurationsoptionen sind auch gleich.
 * Klingeltöne: Im Root-Verzeichnis des TFTP-Servers werden in der Datei _Ringlist.xml_ (s.u.) die Klingeltöne definiert, die per Telefon-Menue auswählbar sein sollen. Das Format der Dateien sollte 8 Bit raw, headerless und U-law sein. Hier muss man ggf. etwas mit dem Audio-Editor der Wahl (sox, audacity, etc.) experimentieren.
+* In der Datei _dialplan.xml_ wird (insbesondere) festgelegt, wie das Telefon beim Wählen reagiert. In der Beispieldatei (s.u.) ist definiert, dass beim Wählen einer vierstelligen Durchwahl nur eine Sekunde gewartet wird, bevor das Telefon wählt. In allen anderen Fällen wird 10 Sekunden gewartet. Man kann aber immer mit einer der Kontext-Tasten unter dem Display mittels "Call" den Wählvorgang einleiten.
+* Die Menuetexte der Telefone sind grundsätzlich englisch. Eine deutsche Sprachanpassung existiert wohl, aber funktioniert anscheinend nur in Verbindung mit dem Cisco CallManager.
 * Nützliche Links:
 ** http://www.cisco.com/en/US/products/ps10326/tsd_products_support_series_home.html[Cisco Produktseite]
 ** http://www.voip-info.org/wiki/view/Asterisk+phone+cisco+79x1+xml+configuration+files+for+SIP[Asterisk phone cisco 79x1 xml configuration files for SIP]
@@ -84,11 +86,14 @@ drwxr-xr-x 2 nobody root    4096 Feb  9 16:21 .
 drwxr-xr-x 3 root   root    4096 Aug 30 12:12 ..
 -rw-r--r-- 1 root   root   45308 Aug 16 10:19 BOOT69xx.0-0-0-14.zz.sgn
 -rw-r--r-- 1 root   root  226184 Nov  1 10:06 DSP69xx.0-0-0-11.zz.sgn
+-rw-r--r-- 1 root   root     407 Feb 15 11:34 Ringlist.xml
 -rw-r--r-- 1 root   root    6966 Feb 10 10:44 SEPD0D0FD17395E.cnf.xml
 -rw-r--r-- 1 root   root     483 Nov 22 18:10 SIP69xx.9-2-2-7.loads
 -rw-r--r-- 1 root   root 2967320 Nov 22 18:09 SIP69xx.9-2-2-7.zz.sgn
 -rw-r--r-- 1 root   root 3240104 Feb  2 16:00 cmterm-69xx-sip.9-2-2-7.zip
 -rw-r--r-- 1 root   root     148 Feb  9 14:49 dialplan.xml
+-rw-r--r-- 1 root   root   39122 Feb 13 11:54 riff.raw
+-rw-r--r-- 1 root   root   39756 Feb 13 11:54 riff2.raw
 --------------------------------------
 
 === _/srv/tftp/dialplan.xml_ ===
