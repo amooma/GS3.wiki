@@ -2,42 +2,17 @@
 
 == Allgemeines ==
 
-Cisco CP-69xx sind Business-VoIP-Telefone für den Gebrauch mit dem Cisco
-CallManager. Die Telefone werden standardmässig mit einem Firmware-Image
-ausgeliefert, das das proprietäre SCCP- ("Skinny"-) Protokoll unterstützt. Es
-gibt aber auch Firmware-Images für SIP, die bei Cisco zum Download zur
-Verfügung stehen (kostenpflichtiger Cisco-Account erforderlich, alternativ
-Cisco-Partner um die Images bitten). Die nachfolgende Anleitung wurde mit einem
-CP-6941 erstellt. Sie sollte ebenso mit CP-6921, 6945 und 6961 funktionieren.
-Für das 6901 und das 6911 gibt es (möglicherweise) keine Firmware-Images für
+Cisco CP-69xx sind Business-VoIP-Telefone für den Gebrauch mit dem Cisco CallManager. Die Telefone werden standardmässig mit einem Firmware-Image ausgeliefert, das das proprietäre SCCP- ("Skinny"-) Protokoll unterstützt. Es gibt aber auch Firmware-Images für SIP, die bei Cisco zum Download zur Verfügung stehen (kostenpflichtiger Cisco-Account erforderlich, alternativ Cisco-Partner um die Images bitten). Die nachfolgende Anleitung wurde mit einem CP-6941 erstellt. Sie sollte ebenso mit einem CP-6921, -6945 oder -6961 funktionieren. Für das CP-6901 und das -6911 gibt es (anscheinend) keine Firmware-Images für
 SIP.
 
-Man kann mit den Cisco-Telefonen kein Provisioning machen, wie man es von
-Gemeinschaft gewohnt ist, ausserdem gibt es Einschränkungen bei SIP (s.u.).
-Cisco vermarktet die Telefone auch nicht für SIP und Support für was anderes
-als den Betrieb mit dem Cisco CallManager gibt es nicht. Kurz gesagt, *wer
-die Wahl hat, welche Telefone er für seine Asterisk/Gemeinschaft-Anlage kauft,
-sollte von den Cisco CP-69xx Abstand nehmen* und stattdessen Geräte von Snom,
-Grandstream, Siemens, etc. erwägen.
+Man kann mit den Cisco-Telefonen kein Provisioning machen, wie man es von Gemeinschaft gewohnt ist, ausserdem gibt es Einschränkungen bei SIP (s.u.). Cisco vermarktet die Telefone auch nicht für SIP und Support für was anderes als den Betrieb mit dem Cisco CallManager gibt es nicht. Kurz gesagt, *wer
+die Wahl hat, welche Telefone er für seine Asterisk/Gemeinschaft-Anlage kauft, sollte von den Cisco CP-69xx Abstand nehmen* und stattdessen Geräte von Snom, Grandstream, Siemens, etc. erwägen - oder aber das Gemeinschaft-Provisioning für die Cisco-Geräte erweitern (was nicht ganz trivial sein dürfte). Die hier beschriebene Methode des Betriebs ist für eine grössere Zahl Telefone jedenfalls eher unkomfortabel.
 
-Grundsätzlich funktioniert der Betrieb der Cisco-Telefone an
-Asterisk/Gemeinschaft folgendermassen: Nach den erforderlichen Änderungen am
-Gemeinschaft-Server (s.u.) benötigt man für jedes Telefon eine
-Konfigurationsdatei im XML-Format im Root-Verzeichnis des TFTP-Servers. Nach
-dem Booten bekommen die Cisco-Telefone ihre IP-Daten per DHCP und holen sich
-ihre individuelle Konfigurationsdatei (sowie eine oder mehrere globale
-Konfigurationsdateien) per TFTP vom Gemeinschaft-Server. In der individuellen
-Konfigurationsdatei muss der SIP-Username (Durchwahl) und das SIP-Passwort des
-auf dem Gemeinschaft-Server eingerichteten Benutzers eingetragen sein. Damit
-jedes einzelne Telefon "weiss", welche Konfigurationsdatei die eigene ist,
-haben die Konfigurationsdateien systematische Namen, in denen die MAC-Adresse
-des jeweiligen Telefons auftaucht (z.B. _SEPD0D0FD17395E.cnf.xml_ -
-MAC-Adresse D0:D0:FD:17:39:5E, wichtig: Nur Grossbuchstaben verwenden!).
+Grundsätzlich funktioniert der Betrieb der Cisco-Telefone an Asterisk/Gemeinschaft folgendermassen: Nach den erforderlichen Änderungen am Gemeinschaft-Server (s.u.) benötigt man für jedes Telefon eine Konfigurationsdatei im XML-Format im Root-Verzeichnis des TFTP-Servers. Nach dem Booten bekommen die Cisco-Telefone ihre IP-Daten per DHCP und holen sich ihre individuelle Konfigurationsdatei (sowie eine oder mehrere globale Konfigurationsdateien) per TFTP vom Gemeinschaft-Server. In der individuellen
+Konfigurationsdatei muss der SIP-Username (Durchwahl) und das SIP-Passwort des auf dem Gemeinschaft-Server eingerichteten Benutzers eingetragen sein. Damit jedes einzelne Telefon "weiss", welche Konfigurationsdatei die eigene ist, haben die Konfigurationsdateien systematische Namen, in denen die MAC-Adresse
+des jeweiligen Telefons auftaucht (z.B. _SEPD0D0FD17395E.cnf.xml_ - MAC-Adresse D0:D0:FD:17:39:5E, wichtig: Nur Grossbuchstaben verwenden!).
 
-Nachfolgend wird als Beispiel angenommen, dass der Gemeinschaft-Server und alle
-Telefone sich im IP-Subnetz 10.10.32.0/19 befinden. Die Benutzerin des
-Cisco-Telefons mit der MAC-Adresse D0:D0:FD:17:39:5E ist Lieschen Mueller. Sie
-hat die Durchwahl 7939 (=SIP-Username) und das SIP-Passwort 4711081542 (und ist
+Nachfolgend wird als Beispiel angenommen, dass der Gemeinschaft-Server und alle Telefone sich im IP-Subnetz 10.10.32.0/19 befinden. Die Benutzerin des Cisco-Telefons mit der MAC-Adresse D0:D0:FD:17:39:5E ist Lieschen Mueller. Sie hat die Durchwahl 7939 (=SIP-Username) und das SIP-Passwort 4711081542 (und ist
 mit diesen Daten im Gemeinschaft-Server eingetragen).
 
 == Voraussetzungen ==
@@ -73,6 +48,7 @@ kann man sehen, welche IP-Adresse das Telefon bekommt, welche MAC-Adresse es hat
 * Die unten als Beispiel angeführte XML-Konfigurationsdatei funktioniert, sie enthält aber sowohl Tags, die für ein grundsätzliches Funktionieren des Telefons nicht erforderlich sind als auch nicht alle möglichen Tags. Da Cisco keine Dokumentation zu den Konfigurationsoptionen veröffentlicht, muss man für eine gewünschte Option (z.B. Tastenbelegung) ggf. etwas herumprobieren. Die Cisco-VoIP-Telefone der Produktreihe 79xx werden auf die gleiche Art konfiguriert (XML-Datei per TFTP) und viele Konfigurationsoptionen sind auch gleich.
 * Bevor man das Telefon anschliesst und mit Strom versorgt, sollten alle Änderungen vorgenommen sein und die erforderlichen Dateien im TFTP-Rootverzeichnis vorliegen. Als erstes flasht das Telefon dann die SIP-Firmware und startet neu. Wenn danach alles glatt geht, erscheinen auf dem Display die konfigurierten Daten und das Telefon funktioniert.
 * Findet ein Telefon keine Konfigurationsdatei auf dem TFTP-Server, versucht es ca. alle 30 s erneut, eine Datei zu laden. Sobald es eine Datei geladen hat, unterbleiben weitere Ladeversuche. Hat man eine Konfigurationsdatei geändert und will, dass das Telefon die Datei lädt, führt man per Telefon-Menue einen Reset durch (die Taste mit dem Zahnrad drücken und dann zu den "Admin-Settings" und "Reset All" durchhangeln).
+* Mit der unten als Beispiel angeführten XML-Konfigurationsdatei funktioniert das Cisco-Telefon grundsätzlich, aber Sie schöpft nicht alle Möglichkeiten aus, die das Telefon bietet. Die Voicemail-Taste funktioniert (Tag "messagesNumber") bei einem Standard-Gemeinschaft, ist aber leicht anpassbar, wenn man eine andere Nummer für Voicemail verwendet. Die Line-Tasten am Display lassen sich mit verschiedenen Funktionen belegen (Tag "featureID"), nicht nur mit einer SIP-Line, sondern z.B. auch mit einer Kurzwahl. Innerhalb der Gemeinschaft-Anlage funktionieren Konferenz und Call-Transfer. Weniger trivial ist das Telefonbuch: Cisco sieht hier ein "Personal-" und ein "Corporate-Directory" vor - bei beiden wird eine HTTP-URL aufgerufen, die man auch in der XML-Konfigurationsdatei definieren kann. Wenn man entsprechende Verzeichnisse und Dateien auf dem Webserver der Gemeinschaft-Anlage einrichtet, kann man hier zumindest eine rudimentäre Funktionalität gewährleisten.
 * Nützliche Links:
 ** http://www.cisco.com/en/US/products/ps10326/tsd_products_support_series_home.html[Cisco Produktseite]
 ** http://www.voip-info.org/wiki/view/Asterisk+phone+cisco+79x1+xml+configuration+files+for+SIP[Asterisk phone cisco 79x1 xml configuration files for SIP]
