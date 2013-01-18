@@ -34,7 +34,7 @@ Cisco-Telefonen ihren TFTP-Server "mitteilt" (s.u.)
 * NAT für Asterisk/SIP abschalten
     * In _/opt/gemeinschaft/etc/asterisk/sip.conf_  
       nat = never  
-      setzen. *Wer SIP mit NAT-Unterstützung braucht, kann die Cisco-Telefone nicht benutzen.*
+      setzen. **Wer SIP mit NAT-Unterstützung braucht, kann die Cisco-Telefone nicht benutzen.**
     * Danach Asterisk neu starten und mit  
       asterisk -rvvvvvv  
       auf den laufenden Asterisk aufschalten. Ein  
@@ -52,6 +52,8 @@ kann man sehen, welche IP-Adresse das Telefon bekommt, welche MAC-Adresse es hat
 * Bevor man das Telefon anschliesst und mit Strom versorgt, sollten alle Änderungen vorgenommen sein und die erforderlichen Dateien im TFTP-Rootverzeichnis vorliegen. Als erstes flasht das Telefon dann die SIP-Firmware und startet neu. Wenn danach alles glatt geht, erscheinen auf dem Display die konfigurierten Daten und das Telefon funktioniert.
 
 * Findet ein Telefon keine Konfigurationsdatei auf dem TFTP-Server, versucht es ca. alle 30 s erneut, eine Datei zu laden. Sobald es eine Datei geladen hat, unterbleiben weitere Ladeversuche. Hat man eine Konfigurationsdatei geändert und will, dass das Telefon die Datei lädt, führt man per Telefon-Menue einen Reset durch (die Taste mit dem Zahnrad drücken und dann zu den "Admin-Settings" und "Reset All" durchhangeln).
+
+* Wenn das Telefon partout nicht funktionieren will, obwohl alle hier genannten Massnahmen umgesetzt wurden und stattdessen im daemon.log Meldungen über nicht vorhandene Dateien auftauchen, die das Telefon unbedingt laden will, hilft evtl. ein "Factory Reset": Stromkabel (bei PoE: Netzwerkkabel) des Telefons abziehen und wieder einstecken. Während das Telefon startet und _bevor_ die LED in der Lautsprecher-Taste an- und wieder ausgeht, die "#"-Taste drücken und halten. Dann warten, bis die Line-Tasten orange blinken und die "#"-Taste loslassen. Zum Schluss die Tastenfolge "123456789*0#" eingeben. Danach startet das Telefon wieder neu und tut hoffentlich seinen Dienst.
 
 * Mit der unten als Beispiel angeführten XML-Konfigurationsdatei funktioniert das Cisco-Telefon grundsätzlich, aber Sie schöpft nicht alle Möglichkeiten aus, die das Telefon bietet. Die Voicemail-Taste funktioniert (Tag "messagesNumber") bei einem Standard-Gemeinschaft, ist aber leicht anpassbar, wenn man eine andere Nummer für Voicemail verwendet. Die Line-Tasten am Display lassen sich mit verschiedenen Funktionen belegen (Tag "featureID") - nicht nur mit einer SIP-Line, sondern z.B. auch mit einer Kurzwahl. Innerhalb der Gemeinschaft-Anlage funktionieren Konferenz und Call-Transfer. Weniger trivial ist das Telefonbuch: Cisco sieht hier ein "Personal-" und ein "Corporate-Directory" vor - bei beiden wird eine HTTP-URL aufgerufen, die man auch in der XML-Konfigurationsdatei definieren kann. Wenn man entsprechende Verzeichnisse und Dateien auf dem Webserver der Gemeinschaft-Anlage einrichtet, kann man hier zumindest eine rudimentäre Funktionalität gewährleisten. Da Cisco keine Dokumentation zu den Konfigurationsoptionen veröffentlicht, muss man für eine gewünschte Option (z.B. Tastenbelegung) ggf. etwas herumprobieren. Die Cisco-VoIP-Telefone der Produktreihe 79xx werden auf die gleiche Art konfiguriert (XML-Datei per TFTP) und viele Konfigurationsoptionen sind auch gleich.
 
