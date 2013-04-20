@@ -4,7 +4,7 @@ Die Gateway-Gruppe mit dem Titel "SIP-GW (dus.net)" ist in der Standardinstallat
 
 ## Einrichtung im Frontend
 
-Unter "SIP-Gateways" sind fünf Einträge zu erzeugen:
+Unter "SIP-Gateways" ist nur noch ein Eintrag zu erzeugen (nicht mehr wie in der Vergangenheit fünf Einträge)
 
 ### dus.net
 
@@ -12,15 +12,15 @@ Unter "SIP-Gateways" sind fünf Einträge zu erzeugen:
 
 **Proxy:**
 
-**Benutzername:** 00038XXXXXXX@dus.net *User-ID des Master-Accounts* 
+**Benutzername:** 000387212345@dus.net *User-ID des Master-Accounts* 
 
-**Paßwort:** XXgeheimXX *kann bei dus.net in den Account-Einstellungen geändert werden* 
+**Paßwort:** XXgeheimXX (Beispiel-Passwort: ?IcOnMnPb97& )
 
 **Ausgehende Anrufe:** ja
 
 **Registrieren:** ja
 
-**Wählbefehl:** SIP/{number:1}@{gateway} *steht wahrscheinlich schon drin*
+**Wählbefehl:** SIP/{number:1}@{gateway}
 
 **Gruppe:** SIP-GW (dus.net)
 
@@ -38,57 +38,23 @@ Unter "SIP-Gateways" sind fünf Einträge zu erzeugen:
 
 **Codecs:** *wie bei dus.net eingestellt*
 
-### dus_net_in_server_1
+Nach dem alle Daten eingetragen sind speichern klicken. Anschliessend das zuvor bearbeitete Gateway wieder aufrufen und überprüfen ob das Passwort korrekt ist. Es ist möglich, dass Sonderzeichen im Passwort fehlen. Als Workaround kann das Passwort in MySQL direkt eingegeben werden. Dazu auf der Konsole als root anmelden und folgende Schritte durchführen.
 
-**Registrar:** talos.dus.net
+`root@gemeinschaft:~# mysql`
 
-**Proxy:** *bleibt frei*
+`mysql> use asterisk;`
 
-**Benutzername:** *bleibt frei*
+`mysql> select * from gates;`
+In dieser Tabelle kann die id des dus.net SIP-Gateway identifiziert werden. Im folgenden wird angenommen, dass die 21 die id des dus-Gateway ist.
 
-**Paßwort:** *bleibt frei*
+Nun kann das Passwort eingetragen werden (in diesem Beispiel wird das Passwort ?IcOnMnPb97& und die id 21 angenommen).
+`mysql> update gates set pwd = '?IcOnMnPb97&' where id = '21';`
 
-**Ausgehende Anrufe:** nein
+Wird der Eintrag von dus.net danach im GUI mit "bearbeiten" angezeigt und (auch ohne Änderungen) anschliessend gespeichert, so ist das Passwort wieder unvollständig in der Datenbank und obige Schritte müssen wiederholt werden.
 
-**Registrieren:** nein
-
-**Wählbefehl:** *bleibt frei*
-
-**Gruppe:** SIP-GW (dus.net)
-
-**Port:** 5060
-
-**Hinter NAT:** ja
-
-**RTP-Strom umlenken:** nein
-
-**Verfügbarkeit Prüfen:** nein
-
-**Gleichzeitige Anrufe:** 0
-
-**DTMF-Modus:** rfc2833
-
-**Codecs:** *wie bei dus.net eingestellt*
-
-###dus_net_in_server_2
-
-wie in dus_net_in_server_1, bis auf
-
-**Registrar:** zelos.dus.net
-
-###dus_net_in_server_3
-
-wie in dus_net_in_server_1, bis auf
-
-**Registrar:** helilos.dus.net
-
-### dus_net_in_server_4
-
-wie in dus_net_in_server_1, bis auf
-
-**Registrar:** taris.dus.net
 
 ## CLIP
+**Die folgenden Änderungen sind wahrscheinlich nicht mehr notwendig**
 
 Leider kommt dus.net mit RFC-konformer Caller ID nicht klar, daher ist ein Patch an der Datei /opt/gemeinschaft/etc/asterisk/e.ael notwendig.
 
@@ -106,4 +72,3 @@ ist zu ersetzen durch:
       SIPAddHeader(P-Preferred-Identity: ${QUOTE(${URIENCODE(${CALLERID(name)})})} <sip:${CALLERID(num)}@${r_${r}_cid_host}>);
    }
 ```
-
