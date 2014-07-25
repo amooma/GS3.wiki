@@ -4,11 +4,11 @@ h2. Das Basissystem
 
 Für eine möglichst einfache Installation gibt es hier ein Installations-Skript. Damit kann Gemeinschaft auf einem frisch installierten Debian Linux in der Version 6 ("Squeeze") installiert werden. Das können Sie am einfachsten mit der folgenden CD installieren:
 
-*Alles Versionen AUSSER 3.2-RC und 1.8_testing:
+h3. Alles Versionen AUSSER 3.2-RC und 1.8_testing:
 
 "http://cdimage.debian.org/cdimage/archive/6.0.7/i386/iso-cd/debian-6.0.7-i386-netinst.iso":http://cdimage.debian.org/cdimage/archive/6.0.7/i386/iso-cd/debian-6.0.7-i386-netinst.iso
 
-*3.2-RC und 1.8_testing:
+h3. 3.2-RC und 1.8_testing:
 
 "http://cdimage.debian.org/debian-cd/7.6.0/i386/iso-cd/debian-7.6.0-i386-netinst.iso":http://cdimage.debian.org/debian-cd/7.6.0/i386/iso-cd/debian-7.6.0-i386-netinst.iso
 
