@@ -19,6 +19,9 @@ Minimales System installieren ohne grafische Oberfläche. "Minimal" heißt wirkl
 h2. Gemeinschaft
 
 Bitte als root einloggen und folgende Befehle eingeben:
+
+h3. Stable 3.1
+
 ```
 cd /tmp
 wget --no-check-certificate https://github.com/amooma/GS3/raw/3.1/install.sh
@@ -26,6 +29,14 @@ chmod u+x install.sh
 ./install.sh
 ```
 
+h3. 3.2 RC
+
+```
+cd /tmp
+wget --no-check-certificate https://github.com/amooma/GS3/raw/3.2-RC/install.sh
+chmod u+x install.sh
+./install.sh
+```
 Warten.
 
 Fertig.
