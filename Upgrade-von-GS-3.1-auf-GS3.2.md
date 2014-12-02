@@ -73,3 +73,6 @@ Die alte GS herunterfahren, die Netzwerk-Konfiguration der neuen GS auf die der 
 Sollten Probleme auftauchen, kann zunächst die neue Anlage gestoppt und die alte Anlage reaktiviert werden.
 
 Bei dieser Anleitung ist bestimmt nicht jeder Aspekt berücksichtigt (z.B. ISDN-Karten, externe MySQL-Server, Cluster, ...) worden. Es werden aber alle User, die Anruflisten, die provisionierten Telefone und die Gateway-Konfigurationen übernommen. 
+
+Link zum Datenbank-Updatescript:
+[http://update.markwardt-software.de/db-migration_31-32.zip](http://update.markwardt-software.de/db-migration_31-32.zip)
