@@ -4,9 +4,6 @@ h2. Das Basissystem
 
 Für eine möglichst einfache Installation gibt es hier ein Installations-Skript. Damit kann Gemeinschaft auf einem frisch installierten Debian Linux in der Version 6 ("Squeeze") installiert werden. Das können Sie am einfachsten mit der folgenden CD installieren:
 
-h3. Alle Versionen AUSSER 3.2-RC und 1.8_testing:
-
-"http://cdimage.debian.org/cdimage/archive/6.0.7/i386/iso-cd/debian-6.0.7-i386-netinst.iso":http://cdimage.debian.org/cdimage/archive/6.0.7/i386/iso-cd/debian-6.0.7-i386-netinst.iso
 
 h3. 3.2 (aktuelle Stable), 3.2-RC und 1.8_testing:
 
@@ -16,15 +13,19 @@ oder für 64-Bit-Systeme die Architektur "amd64" statt "i386".
 
 Minimales System installieren ohne grafische Oberfläche. "Minimal" heißt wirklich minimal und nicht noch sonst was dazu!
 
+h3. Alle Versionen AUSSER 3.2 (aktuelle Stable), 3.2-RC und 1.8_testing:
+
+"http://cdimage.debian.org/cdimage/archive/6.0.7/i386/iso-cd/debian-6.0.7-i386-netinst.iso":http://cdimage.debian.org/cdimage/archive/6.0.7/i386/iso-cd/debian-6.0.7-i386-netinst.iso
+
 h2. Gemeinschaft
 
 Bitte als root einloggen und folgende Befehle eingeben:
 
-h3. Stable 3.1
+h3. Stable 3.2
 
 ```
 cd /tmp
-wget --no-check-certificate https://github.com/amooma/GS3/raw/3.1/install.sh
+wget --no-check-certificate https://github.com/amooma/GS3/raw/3.2/install.sh
 chmod u+x install.sh
 ./install.sh
 ```
