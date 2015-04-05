@@ -22,4 +22,4 @@ h1. Sonstiges
 * GUI für einfaches IVR
 * Polycom und Tiptel Provisioning
 
-Weitere Infos gibt es übrigens auf "http://github.com/amooma/GemeinschaftPBX/blob/3.0/usr/share/doc/gemeinschaft/CHANGES.txt":http://github.com/amooma/GemeinschaftPBX/blob/3.0/usr/share/doc/gemeinschaft/CHANGES.txt
+Weitere Infos gibt es übrigens auf "http://github.com/amooma/GS3/blob/3.0/usr/share/doc/gemeinschaft/CHANGES.txt":http://github.com/amooma/GS3/blob/3.0/usr/share/doc/gemeinschaft/CHANGES.txt
