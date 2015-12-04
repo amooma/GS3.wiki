@@ -37,6 +37,10 @@ See the specials below for your provider.
 
 Return to the _SIP gateways_ and set the _Group_ now to the Gateway group just added or reviewed.
 
+## Configure _Inbound Routes_
+
+If you add something, your entries **must** begin with a **^** otherwise you _will_ have unpredictable results.
+
 
 ## Provider related specials
 
