@@ -24,7 +24,7 @@ the following example could probably work for you
 
 > 4989\<base trunk number\>$1
 
-where we assume the country is Germany (49) the area code (89) is Munich, the base trunk number has to be replaced by you and $1 will add your extension.
+where we assume the country is Germany (49) the area code (89) is Munich, the base trunk number has to be replaced by you and $1 will add your extension out of the pattern (.*) in previous line.
 
 Check the _Inbound DIDs_ within the _Gateway Groups_ to map the incoming number to the extensions of your configured users. Something like the following example could probably work for you
 
