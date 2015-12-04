@@ -9,6 +9,7 @@ Add "_@sipgate.de_" to your username, thus it will look like "_\<account number\
 
 Within the Sipgate help center you will find the supported codecs (https://secure.sipgate.de/faq/index.php?do=displayArticle&article=302&id=219)
 
+You do not have to enter anything for _Outbound caller-ID_ if you use the MSN numbers within your user setup.
 If you are modifying the _Outbound caller-ID_ do not forget the leading **^** otherwise your outgoing calls will fail as it it will match any case within a number with unpredictable results.
 
 ## Sipgate Trunk
