@@ -15,7 +15,7 @@ Within your account at Sipgate (https://secure.live.sipgate.de/settings/trunking
 
 At the bottom of the page you'll find the setting for the _SIP gateway_.
 
-** SIP Gateways**
+**SIP Gateways**
 Add "_@sipconnect.sipgate.de_" to your username, thus it will look like "_\<account number\>t0\@sipconnect.sipgate.de_".
 
 **Gateway group**
