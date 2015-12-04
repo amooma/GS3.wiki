@@ -17,9 +17,16 @@ At the bottom of the page you'll find the setting for the _SIP gateway_.
 
 Add "_@sipconnect.sipgate.de_" to your username, thus it will look like "_\<account number\>t0\@sipconnect.sipgate.de_".
 
-You will at least have to check the _Inbound DIDs_ within the _Gateway Groups_ to map the incoming number to the extensions of your configured users.
+Check the _Outbound caller-ID_, it should contain the mapping to the base trunk number, where something like 
+the following example could probably work for you
 
-Something like that could work for you
+> ^(.*)
+
+> 4989<base trunk number\>$1
+
+where we assume the country is Germany (49) the area code (89) is Munich, the base trunk number has to be replaced and $1 will map to your extension.
+
+Check the _Inbound DIDs_ within the _Gateway Groups_ to map the incoming number to the extensions of your configured users. Something like the following example could probably work for you
 
 > ^(?:(?:49|0)89)?\<base number\>(.*)
 
