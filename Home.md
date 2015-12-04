@@ -13,6 +13,7 @@ Be patient, the Menu on the right is valid for now - just starting a structure.
 1. [[Helper scripts]]
 1. [[Maintenance tasks]]
 1. [[Command reference]]
+1. [[Update guidelines]]
 1. [[Troubleshooting]]
 1. [[FAQ]]
 1. [[Professional support]]
