@@ -6,6 +6,8 @@ Add "_@sipgate.de_" to your username, so will look like "_\<account number\>e\<e
 
 Within the Sipgate help center you will find the supported codecs (https://secure.sipgate.de/faq/index.php?do=displayArticle&article=302&id=219)
 
+If you are modifying the _Outbound caller-ID_ do not forget the leading ^ or your outgoing calls will fail as it it will match any case within a number with unpredictable results.
+
 ## Sipgate Trunk
 
 Within your account at Sipgate (https://secure.live.sipgate.de/settings/trunking/) follow the link to your phone base line /settings/trunking/detailtrunk/for/\<your login account\>
