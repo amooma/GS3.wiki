@@ -22,7 +22,7 @@ the following example could probably work for you
 
 > ^(.*)
 
-> 4989<base trunk number\>$1
+> 4989\<base trunk number\>$1
 
 where we assume the country is Germany (49) the area code (89) is Munich, the base trunk number has to be replaced and $1 will map to your extension.
 
