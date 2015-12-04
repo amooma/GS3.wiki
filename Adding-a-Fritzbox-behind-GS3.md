@@ -15,5 +15,7 @@ _anderer Anbieter_ auswählen
 * Kennwort: SIP password, do not use the PIN here (go to the _Adminitration_ -> _User_ -> and edit to review
 * Registrar: Your GS3 box, either DNS name or IP
 * Weiter -> review your input -> Weiter -> a test to connect to your GS3 will be run -> Weiter
-* Go to _Telefoniegräte_ and allocate the new number to a service (i.e. device, answering machine etc.)
+* Go to _Telefoniegeräte_ and allocate the new number to a service (i.e. device, answering machine etc.)
 
+***
+[Wiki Top](/amooma/GS3/wiki)
