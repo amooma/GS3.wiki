@@ -2,7 +2,7 @@
 
 Within your account at Sipgate (https://secure.sipgate.de/user/settings.php#phones) you will find all user/password information for your phone numbers.
 
-Add "@sipgate.de" to your username, so will look like "\<number\>e\<ext\>@sipgate.de".
+Add "@sipgate.de" to your username, so will look like "\<account number\>e\<ext\>@sipgate.de".
 
 Within the Sipgate help center you will find the supported codecs (https://secure.sipgate.de/faq/index.php?do=displayArticle&article=302&id=219)
 
@@ -12,4 +12,4 @@ Within your account at Sipgate (https://secure.live.sipgate.de/settings/trunking
 
 At the bottom of the page you'll find the setting for the _SIP gateway_.
 
-Add "@sipconnect.sipgate.de" to your username, so will look like "\<number\>t0@sipconnect.sipgate.de".
+Add "@sipconnect.sipgate.de" to your username, so will look like "\<account number\>t0@sipconnect.sipgate.de".
