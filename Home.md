@@ -10,6 +10,7 @@ Be patient, the Menu on the right is valid for now - just starting a structure.
 1. [[Adding phonebook]]
 1. [[Adding provisioning]]
 1. [[Adding fax]]
+1. [[Routing specials]]
 1. [[Helper scripts]]
 1. [[Maintenance tasks]]
 1. [[Command reference]]
