@@ -25,7 +25,9 @@ Only use those which your provider supports.
 
 See the specials below for your provider.
 
-## Next you will need to add a gateway within _Gateway groups_.
+## Configure _Gateways groups_
+
+Next you will need to add a gateway within _Gateway groups_ in the menu.
 
 Add a new gateway group if not already in the list and title it with your providers _Registrar/Server_ (see before)
 
