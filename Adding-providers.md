@@ -1,6 +1,6 @@
 Adding providers starts in the web interface with _Routes_.
 
-You have to enter a _SIP-Gateway_ first and need some basic information from your provider. This is the most important part to connect to your provider.
+You have to enter a _SIP-Gateway_ first and need some basic information from your provider. This is the most important part to connect to your provider. Read the annotations below the input masks, as they will provide some technical help. If your not familiar with regular expressions a good starting point is http://www.andymatthews.net/read/2009/10/22/A-beginners-guide-to-regular-expressions (you may find more on the web with the search term "_regular expressions for beginners_").
 
 ## Common
 Give a meaningful _Title_ to ease the recognition in the config. You may want to name it like your phone or the base trunk number.
@@ -18,7 +18,7 @@ Read the comment below the input mask. If you simply want to call to the outside
 Leave empty for now.
  
 ### is behind NAT
-Is always _yes_ if you have a dialup line to the world.
+Is always _yes_ if you have a dialup line (DSL) to the world.
 
 ### Codecs
 Only use those which your provider supports.
