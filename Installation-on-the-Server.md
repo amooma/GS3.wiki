@@ -4,4 +4,4 @@
 1. [[Software Installation]]
 
 ***
-"Top Wiki":https://github.com/amooma/GS3/wiki
+[Wiki Top](/amooma/GS3/wiki)
