@@ -1,4 +1,5 @@
 Welcome to the GS3 wiki, choose below
+
 1. [[Installation on the Server]]
 1. [[First configuration steps]]
 1. [[Adding providers]]
