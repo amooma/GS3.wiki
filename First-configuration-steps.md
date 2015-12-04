@@ -9,3 +9,5 @@ If you have done so, you may safely delete all entries which you do not need for
 
 and start with the configuration of your needs.
 
+***
+[Wiki Top](/amooma/GS3/wiki)
