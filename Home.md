@@ -1,6 +1,6 @@
 Welcome to the GS3 wiki!
 
-Be patient, the Menu on the right is valid for now.
+Be patient, the Menu on the right is valid for now - just starting a structure.
 ***
 1. [[Installation on the Server]]
 1. [[First configuration steps]]
