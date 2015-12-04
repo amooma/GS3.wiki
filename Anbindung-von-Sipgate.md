@@ -24,7 +24,7 @@ Something like that could work for you
 
 > $1
 
-The example says you are in Germany (49) have an area code of Munich (89) and yout users have the plain extension configured (everything behind the base number).
+The example says you are in Germany (49) have an area code of Munich (89) and your users/extensions have the plain extension configured (everything behind the base number).
 
 ***
 [Wiki Top](/amooma/GS3/wiki)
