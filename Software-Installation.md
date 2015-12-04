@@ -1,4 +1,4 @@
-**STRONG WARING**: Never use GS3 on an internet direct connected line -> Checkout GS4 for a safer approach!
+**STRONG WARNING**: Never use GS3 on an internet direct connected line -> Checkout GS4 for a safer approach!
 
 ### We recommend
 1. using a provider only, do not allow incoming connections from the net.
