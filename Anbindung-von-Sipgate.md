@@ -10,7 +10,7 @@ If you are modifying the _Outbound caller-ID_ do not forget the leading **^** ot
 
 ## Sipgate Trunk
 
-Within your account at Sipgate (https://secure.live.sipgate.de/settings/trunking/) follow the link to your phone base line /settings/trunking/detailtrunk/for/\<your login account\>
+Within your account at Sipgate (https://secure.live.sipgate.de/settings/trunking/) follow the link to your phone base line /settings/trunking/detailtrunk/for/\<your sipgate connect account\>
 
 At the bottom of the page you'll find the setting for the _SIP gateway_.
 
