@@ -2,7 +2,7 @@ Adding providers starts in the web interface with _Routes_.
 
 You have to enter a _SIP-Gateway_ first and need some basic information from your provider. This is the most important part to connect to your provider.
 
-### Common
+## Common
 Give a meaningful _Title_ to ease the recognition in the config. You may want to name it like your phone or the base trunk number.
 
 ### Registrar Server
@@ -36,7 +36,8 @@ See the specials below for your provider.
 Return to the _SIP gateways and set the _Group_ now to the Gateway group just added or reviewed.
 
 
-## Provider specials
+## Provider related specials
+
 1. [[Anbindung von Sipgate]]
 1. [[Anbindung von dus.net SIP mit DDI]]
 
