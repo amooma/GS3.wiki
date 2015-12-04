@@ -3,7 +3,7 @@ Welcome to the GS3 wiki, choose below
 1. [[Installation on the Server]]
 1. [[First configuration steps]]
 1. [[Adding providers]]
-1. [[Adding users]]
+1. [[Adding users]] (i.e. extensions)
 1. [[Adding phone devices]]
 1. [[Adding phonebook]]
 1. [[Adding provisioning]]
