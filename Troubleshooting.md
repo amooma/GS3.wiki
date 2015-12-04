@@ -1,5 +1,3 @@
-## Troubleshooting
-***
 1. [[Trouble - Installation on the Server]]
 1. [[Trouble - First configuration steps]]
 1. [[Trouble - Adding providers]]
