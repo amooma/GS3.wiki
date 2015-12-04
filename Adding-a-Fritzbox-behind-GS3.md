@@ -1,1 +1,19 @@
-If you have the need for adding a Fritzbox behind GS3, youll have to add 
+This is a special use case if you want to have f.e. the families phones on the fritzbox with wlan and a private lan and, on the other side, an office area - all behind one internet access. You need to have a separate network in front of the Fritzbox in this case for the phones and computers for the office.
+
+If you have this need for adding a Fritzbox behind GS3, you will have to add an entry on the Fritzbox 
+
+_Telefonie_ -> _Eigene Rufnummern_ -> Neue Rufnummer
+
+_Internetrufnummer_ -> _Weiter_
+
+_anderer Anbieter_ auswählen 
+
+* Rufnummer für die Anmeldung: \<area code\>\<number\> (f.e. 0891234567, where 089 ist full area code)
+* Interne Rufnummer in der Fritzbox: any number you decide, could be a shorter version
+* Zugangsdaten
+* Benutzername: configured _User_ in GS3
+* Kennwort: SIP password, do not use the PIN here (go to the _Adminitration_ -> _User_ -> and edit to review
+* Registrar: Your GS3 box, either DNS name or IP
+* Weiter -> review your input -> Weiter -> a test to connect to your GS3 will be run -> Weiter
+* Go to _Telefoniegräte_ and allocate the new number to a service (i.e. device, answering machine etc.)
+
