@@ -6,6 +6,10 @@
 1. [[Trouble - Adding phonebook]]
 1. [[Trouble - Adding Provisioning]]
 1. [[Trouble - Adding Fax]]
+1. [[Trouble - Routing specials]]
+1. [[Trouble - Making calls]]
+1. [[Trouble - Helper scripts]]
+1. [[Trouble - Maintenance tasks]]
 1. [[FAQ]]
 1. [[Professional support]]
 
