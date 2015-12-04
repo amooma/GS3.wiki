@@ -12,4 +12,4 @@ Within your account at Sipgate (https://secure.live.sipgate.de/settings/trunking
 
 At the bottom of the page you'll find the setting for the _SIP gateway_.
 
-Add "@sipconnect.sipgate.de" to your username, so will look like "\<account number\>t0@sipconnect.sipgate.de".
+Add "@sipconnect.sipgate.de" to your username, so will look like "\<account number\>t0\@sipconnect.sipgate.de".
