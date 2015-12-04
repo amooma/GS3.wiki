@@ -16,5 +16,12 @@ Add "_@sipconnect.sipgate.de_" to your username, so will look like "_\<account n
 
 You will at least have to check the _Inbound DIDs_ within the _Gateway Groups_ to map the incoming number to the extensions of your configured users.
 
+Something like that could work for you
+
+> ^(?:(?:49|0)89)?\<base number\>(.*)
+
+> \$1
+The example says you are in Germany (49) have an area code of Munich (89) and yout users have the plain extension configured (everything behind the base number).
+
 ***
 [Wiki Top](/amooma/GS3/wiki)
