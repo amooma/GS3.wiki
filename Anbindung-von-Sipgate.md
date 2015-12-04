@@ -21,6 +21,7 @@ Something like that could work for you
 > ^(?:(?:49|0)89)?\<base number\>(.*)
 
 > \$1
+
 The example says you are in Germany (49) have an area code of Munich (89) and yout users have the plain extension configured (everything behind the base number).
 
 ***
