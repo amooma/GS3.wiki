@@ -35,7 +35,7 @@ _Permit inbound calls_ to receive phone calls.
 
 See the specials below for your provider.
 
-Return to the _SIP gateways and set the _Group_ now to the Gateway group just added or reviewed.
+Return to the _SIP gateways_ and set the _Group_ now to the Gateway group just added or reviewed.
 
 
 ## Provider related specials
