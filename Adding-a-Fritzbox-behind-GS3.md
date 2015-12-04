@@ -10,7 +10,9 @@ _anderer Anbieter_ auswählen
 
 * Rufnummer für die Anmeldung: \<area code\>\<number\> (f.e. 0891234567, where 089 ist full area code)
 * Interne Rufnummer in der Fritzbox: any number you decide, could be a shorter version
-* Zugangsdaten
+
+Zugangsdaten
+
 * Benutzername: configured _User_ in GS3
 * Kennwort: SIP password, do not use the PIN here (go to the _Adminitration_ -> _User_ -> and edit to review
 * Registrar: Your GS3 box, either DNS name or IP
