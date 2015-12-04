@@ -1,4 +1,4 @@
-Sipgate has different settings in GS3 depending on the product you have registered.
+Sipgate has different settings in GS3 depending on the product you have registered for.
 
 ## Sipgate Basic or Sipgate Plus
 
