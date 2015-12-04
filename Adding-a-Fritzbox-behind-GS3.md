@@ -1,0 +1,1 @@
+If you have the need for adding a Fritzbox behind GS3, youll have to add 
