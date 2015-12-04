@@ -1,4 +1,4 @@
-# Troubleshooting
+## Troubleshooting
 ***
 1. [[Trouble - Installation on the Server]]
 1. [[Trouble - First configuration steps]]
@@ -10,3 +10,6 @@
 1. [[Trouble - Adding Fax]]
 1. [[FAQ]]
 1. [[Professional support]]
+
+***
+[Wiki Top](/amooma/GS3/wiki)
