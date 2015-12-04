@@ -1,0 +1,7 @@
+## Installation on the Server
+***
+1. [[Hardware Installation]]
+1. [[Software Installation]]
+
+***
+"Top Wiki":https://github.com/amooma/GS3/wiki
