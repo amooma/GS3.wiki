@@ -1,8 +1,10 @@
+Sipgate has different settings in GS3 depending on the product you have registered.
+
 ## Sipgate Basic or Sipgate Plus
 
 Within your account at Sipgate (https://secure.sipgate.de/user/settings.php#phones) you will find all user/password information for your phone numbers.
 
-**SIP Gateways: **
+**SIP Gateways:** 
 Add "_@sipgate.de_" to your username, thus it will look like "_\<account number\>e\<ext\>@sipgate.de_".
 
 Within the Sipgate help center you will find the supported codecs (https://secure.sipgate.de/faq/index.php?do=displayArticle&article=302&id=219)
@@ -16,11 +18,11 @@ Within your account at Sipgate (https://secure.live.sipgate.de/settings/trunking
 
 At the bottom of the page you'll find the setting for the _SIP gateway_.
 
-**SIP Gateways: **
+**SIP Gateways:** 
 Add "_@sipconnect.sipgate.de_" to your username, thus it will look like "_\<account number\>t0\@sipconnect.sipgate.de_".
 
-**Gateway group: **
-Check the _Outbound caller-ID_ within the _Gateway Groups_ , it should contain the mapping to the base trunk number, where something like 
+**Gateway group:** 
+Check the _Outbound caller-ID_ within the _Gateway Groups_ on the Sipgate sipconnect entry, it should contain the mapping to the base trunk number, where something like 
 the following example could probably work for you
 
 > ^(.*)
