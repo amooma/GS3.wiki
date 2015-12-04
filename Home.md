@@ -19,3 +19,4 @@ Be patient, the Menu on the right is valid for now - just starting a structure.
 1. [[Troubleshooting]]
 1. [[FAQ]]
 1. [[Professional support]]
+1. [[Glossary]]
