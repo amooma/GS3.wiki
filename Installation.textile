@@ -7,7 +7,7 @@ Für eine möglichst einfache Installation gibt es hier ein Installations-Skript
 
 h3. 3.2 (aktuelle Stable), 3.2-RC und 1.8_testing:
 
-"http://cdimage.debian.org/cdimage/archive/7.8.0/i386/iso-cd/debian-7.8.0-i386-netinst.iso":http://cdimage.debian.org/cdimage/archive/7.8.0/i386/iso-cd/debian-7.8.0-i386-netinst.iso
+"http://cdimage.debian.org/cdimage/archive/7.9.0/i386/iso-cd/debian-7.9.0-i386-netinst.iso":http://cdimage.debian.org/cdimage/archive/7.9.0/i386/iso-cd/debian-7.9.0-i386-netinst.iso
 
 oder für 64-Bit-Systeme die Architektur "amd64" statt "i386".
 
